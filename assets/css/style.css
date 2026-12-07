@@ -974,10 +974,11 @@ p {
   }
 
   .hero {
-    height: 30vh;
-    margin-top: 35px;
+    height: 50vh;
+    margin-top: 55px; /* altezza dell'header */
+    padding: 0;
     min-height: 120px;
-    background-position: top center;
+    background-position: center 75%; /* taglia più sopra che sotto */
   }
 
   /* eventi */
