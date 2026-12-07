@@ -18,6 +18,17 @@ elements.forEach(el => {
 });
 
 
+// ===== EVENTI PASSATI =====
+// il sito è statico: nasconde gli eventi passati anche senza ricostruirlo
+const today = new Date().toLocaleDateString('sv-SE', { timeZone: 'Europe/Rome' });
+const eventRows = [...document.querySelectorAll('.event-row[data-date]')];
+eventRows.forEach(row => {
+  row.hidden = row.dataset.date < today;
+});
+const noEvents = document.querySelector('.no-events');
+if (noEvents) noEvents.hidden = eventRows.some(row => !row.hidden);
+
+
 // ===== MENU HAMBURGER =====
 const toggle = document.querySelector('.nav-toggle');
 const menu = document.querySelector('.nav-menu');

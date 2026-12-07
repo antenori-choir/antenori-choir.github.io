@@ -17,7 +17,6 @@ body {
   position: relative;
 }
 
-
 /* SEZIONI */
 section {
   padding: 0px 0;
@@ -58,23 +57,11 @@ p {
   max-width: 1100px;
 }
 
-.simple-list {
-  list-style: none;
-  padding: 0;
-}
-
 .grid-4 {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
   gap: 10px 10px;
 }
-
-.full-image img {
-  width: 100%;
-  height: auto;
-  display: block;
-}
-
 
 @media (max-width: 1024px) {
   .grid-4 {
@@ -162,7 +149,6 @@ p {
   align-items: center;
 }
 
-
 .section-immersive {
   width: 100%;
   height: 500px;
@@ -192,11 +178,6 @@ p {
   display: block;
 }
 }
-
-
-
-
-
 
 /* =========================
    MOBILE NAV
@@ -241,7 +222,6 @@ p {
     border-bottom: 1px solid rgba(255,255,255,0.1);
   }
 
-
   .hero {
     height: 30vh;
     margin-top: 35px;
@@ -254,29 +234,9 @@ p {
   }
 }
 
-
-.quote {
-  padding: 50px 0;
-}
-
-.quote .container {
-  max-width: 700px; /* più stretto */
-}
-
 .quote-text {
-  font-size: 16px;
-  line-height: 1.7;
-  font-style: italic;
   font-weight: bold;
   text-align: center;
-  color: #666; /* più grigio */
-  margin-bottom: 20px;
-}
-
-.quote-author {
-  font-size: 13px;
-  color: #666;
-  text-align: center; /* autore centrato */
 }
 
 /* =========================
@@ -435,7 +395,6 @@ p {
   text-align: center; /* autore centrato */
 }
 
-
 /* =========================
    MEDIA
 ========================= */
@@ -465,14 +424,6 @@ p {
   height: 42px;
   margin-bottom: 10px;
 }
-
-
-
-
-
-
-
-
 
 /* =========================
    EVENTI (tuo codice)
@@ -633,74 +584,9 @@ p {
 }
 }
 
-
 /* =========================
    MEDIA PAGE
 ========================= */
-
-/* VIDEO */
-.video-block {
-  margin-bottom: 60px;
-}
-
-.video-embed {
-  position: relative;
-  padding-bottom: 56.25%;
-  height: 0;
-}
-
-.video-embed iframe {
-  position: absolute;
-  top: 0;
-  left: 0;
-  width: 100%;
-  height: 100%;
-}
-
-.video-caption {
-  margin-top: 10px;
-  font-size: 15px;
-  color: #666;
-}
-
-/* CTA */
-.cta-center {
-  text-align: center;
-  margin-top: 30px;
-  margin-bottom: -30px;
-  font-size: 15px;
-}
-
-.cta-center a {
-  text-decoration: none;
-  color: #000;
-}
-
-.cta-center a:hover {
-  opacity: 0.6;
-}
-
-.buttons-inline {
-  display: flex;
-  justify-content: center;
-  gap: 12px;
-  flex-wrap: wrap;
-}
-
-.btn-minimal {
-  display: inline-block;
-  padding: 12px 26px;
-  border: 1px solid #000;
-  text-decoration: none;
-  color: #000;
-  font-size: 15px;
-  transition: all 0.2s ease;
-}
-
-.btn-minimal:hover {
-  background: #000;
-  color: #fff;
-}
 
 /* AUDIO */
 .audio-block {
@@ -722,7 +608,6 @@ p {
   width: auto;
   margin: 50px auto 10px;
 }
-
 
 /* LINKTREE */
 
@@ -815,7 +700,6 @@ p {
   }
 }
 
-
 .album img {
   width: 100%;
   max-width: 260px;
@@ -836,17 +720,9 @@ p {
   margin-top: 20px;
 }
 
-
-
-
-
 #supportaci .donation-block {
   margin-left: 20px;
 }
-
-
-
-
 
 .video-immersive {
   margin: 80px 0;
@@ -870,7 +746,6 @@ p {
   height: 100%;
   object-fit: cover;
   display: block;
-  transition: transform 0.7s ease;
 }
 
 /* overlay */
@@ -1015,13 +890,6 @@ p {
   line-height: 1.7;
 }
 
-.program-thanks {
-  margin: 28px 0 0;
-  font-size: 15px;
-  color: #666;
-  text-align: center;
-}
-
 @media (max-width: 700px) {
   .concert-program {
     padding-top: 80px;
@@ -1046,14 +914,10 @@ p {
     padding: 0 14px 16px;
   }
 
-
-
   .lyrics {
     font-size: 12px;
   }
 }
-
-
 
 .band-logo {
     display: block;
@@ -1066,30 +930,6 @@ p {
     margin: auto;
     text-align: center;
 }
-
-.band-manifesto {
-    text-align: center;
-    padding: 80px 0;
-}
-
-.band-manifesto p {
-    font-size: clamp(26px,4vw,48px);
-    font-weight: 300;
-    letter-spacing: .08em;
-    margin: .35em 0;
-    color:#222;
-}
-
-.band-video {
-    max-width: 50%;
-    margin: 70px auto;
-}
-
-
-
-
-
-
 
 /* PROGETTI##################à */
 .hero-small{
@@ -1204,7 +1044,7 @@ p {
 
     opacity:.9;
 
-    color:#ddd
+    color:#ddd;
 
     letter-spacing:.08em;
 
@@ -1274,4 +1114,14 @@ p {
 
     }
 
+}
+
+/* EVENTI PASSATI */
+.event-row[hidden],
+.no-events[hidden] {
+  display: none;
+}
+
+.no-events {
+  text-align: center;
 }

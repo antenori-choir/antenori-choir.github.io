@@ -58,7 +58,6 @@ layout: default
   {% endif %}
 {% endfor %}
 
-{% if eventi_in_programma > 0 %}
 <section id="prossimi-eventi" class="eventi">
   <div class="container narrow">
 
@@ -69,7 +68,7 @@ layout: default
       {% assign data_evento = evento.data | date: '%Y-%m-%d' %}
       {% if data_evento >= oggi %}
 
-      <div class="event-row">
+      <div class="event-row" data-date="{{ data_evento }}">
 
         <!-- SINISTRA: immagine -->
         <a href="{{ evento.mappa }}" target="_blank" rel="noopener noreferrer" class="event-image"
@@ -113,9 +112,10 @@ layout: default
       {% endfor %}
     </div>
 
+    <p class="no-events"{% if eventi_in_programma > 0 %} hidden{% endif %}>Al momento non ci sono eventi in programma.</p>
+
   </div>
 </section>
-{% endif %}
 
 <!-- SEZIONE IMMERSIVA (disabilitata)
 <section class="immersive" style="background-image:url('/assets/images/section.jpg')"></section>
@@ -127,7 +127,7 @@ layout: default
 
     <div class="media-grid">
 
-      <a href="https://www.youtube.com/@gliantenoripadova7364" target="_blank" rel="noopener noreferrer" class="media-item">
+      <a href="https://www.youtube.com/@antenori_ita" target="_blank" rel="noopener noreferrer" class="media-item">
         <img src="/assets/images/youtube.svg" alt="YouTube">
         <span>YouTube</span>
       </a>

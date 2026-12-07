@@ -10,7 +10,6 @@ markdown: kramdown
 
 exclude:
   - start-jekyll.bat
-  - start-jekyll.bat.txt
 
 defaults:
   - scope:
