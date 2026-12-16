@@ -24,14 +24,6 @@
   note: "Concerto di Natale del coro Gli Antènori.<br>Inizio alle ore 12:00, al termine della messa.<br>Ingresso da Calle della Madonna. Ingresso gratuito."
   immagine: "/assets/images/evento-5.jpg"
 
-- data: 2027-04-16
-  ora: "20:30"
-  titolo: "Meridiani Paralleli Festival"
-  luogo: "Oratorio di San Giorgio, Piazza del Santo, Padova"
-  mappa: "https://www.google.com/maps/search/?api=1&query=Oratorio+di+San+Giorgio+Piazza+del+Santo+Padova"
-  note: "Concerto del coro Gli Antènori nell'ambito del Meridiani Paralleli Festival.<br>Inizio alle ore 20:30."
-  immagine: "/assets/images/evento-6.jpg"
-
 - data: 2026-11-28
   ora: "16:30"
   titolo: "Gli Antènori al Natale delle Meraviglie"
