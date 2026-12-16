@@ -1057,3 +1057,11 @@ p {
     font-size: 12px;
   }
 }
+
+/* tablet: foto intera, senza ritagli */
+@media (min-width: 601px) and (max-width: 1024px) {
+  .hero {
+    aspect-ratio: 2000 / 1126; /* proporzioni di hero.jpg */
+    max-height: none;
+  }
+}
