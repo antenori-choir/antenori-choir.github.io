@@ -974,11 +974,14 @@ p {
   }
 
   .hero {
-    height: 50vh;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 10 / 7; /* mostra tutto il coro, taglia solo le pareti ai lati */
+    max-height: 80vh;
     margin-top: 55px; /* altezza dell'header */
     padding: 0;
     min-height: 120px;
-    background-position: center 75%; /* taglia più sopra che sotto */
+    background-position: 55% 75%;
   }
 
   /* eventi */
