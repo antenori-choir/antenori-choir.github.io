@@ -1,0 +1,47 @@
+# DATI DELLA NUOVA PAGINA LINKTREE (coroantenori.it/linktree/)
+# Per cambiare un video, un disco o un pulsante basta modificare qui sotto.
+# Il pulsante "Next concert" invece è automatico: legge il primo evento in programma da eventi.yml.
+
+# VIDEO
+# - id: la parte finale dell'indirizzo YouTube (youtube.com/watch?v=QUESTA_PARTE)
+# - title: il titolo da mostrare sotto la miniatura (se vuoto non compare)
+videos:
+  - id: pOLfMdJBk9w
+    title: ""
+  - id: Wpz74tFoUWI
+    title: ""
+
+channel_url: https://www.youtube.com/@antenori_ita?sub_confirmation=1
+
+# DISCHI (immagini in /assets/images/)
+releases:
+  - title: Tales II
+    year: 2025
+    image: tales2.jpg
+    url: https://open.spotify.com/intl-it/artist/2gCHa0jcrMyr2EAPoE8W5P
+  - title: Daûr San Pieri
+    year: 2023
+    image: daursanpieri.jpg
+    url: https://open.spotify.com/intl-it/artist/2gCHa0jcrMyr2EAPoE8W5P
+
+# SEGUICI
+follow:
+  - label: Instagram
+    url: https://www.instagram.com/gli_antenori
+    icon: instagram.svg
+  - label: TikTok
+    url: https://www.tiktok.com/@antenori_coro
+    icon: tiktok.svg
+  - label: YouTube Music
+    url: https://music.youtube.com/@antenori_ita
+    icon: youtubemusic.svg
+
+# SOSTIENICI E CONTATTI
+involved:
+  - label: SUPPORT US
+    url: /it/chi-siamo/#supportaci
+    icon: cuore.svg
+    same_tab: true
+  - label: Email
+    url: mailto:corogliantenori@gmail.com
+    icon: email.svg
