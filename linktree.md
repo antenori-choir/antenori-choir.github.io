@@ -35,13 +35,13 @@ permalink: /linktree/
 
     <div class="linktree-links">
 
-      <a href="/" class="linktree-item">
+      <a href="/it/" class="linktree-item">
         <img src="/assets/images/favicon.png" alt="">
         <span>Website</span>
       </a>
 
       {% if prossimo %}
-      <a href="/en/#upcoming-events" class="linktree-item linktree-item-featured">
+      <a href="/it/#prossimi-eventi" class="linktree-item linktree-item-featured">
         <span class="linktree-item-text">
           <span class="linktree-item-label">Next concert</span>
           <span class="linktree-item-sub">{{ prossimo.titolo_en | default: prossimo.titolo }}<br>{{ prossimo.data | date: "%-d %B %Y" }}</span>
