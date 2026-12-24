@@ -2,6 +2,7 @@
 layout: default
 title: Media
 permalink: /it/media/
+alt_url: /en/media/
 ---
 <section>
   <div class="container narrow">

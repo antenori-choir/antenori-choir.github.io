@@ -1,0 +1,80 @@
+{% assign L = page.lang | default: 'it' %}
+{% assign t = site.data.i18n[L] %}
+{% assign oggi = 'now' | date: '%Y-%m-%d' %}
+{% assign mesi = t.months %}
+{% assign eventi_in_programma = 0 %}
+{% for evento in site.data.eventi %}
+  {% assign data_evento = evento.data | date: '%Y-%m-%d' %}
+  {% if data_evento >= oggi %}
+    {% assign eventi_in_programma = eventi_in_programma | plus: 1 %}
+  {% endif %}
+{% endfor %}
+
+<section id="{{ t.events_id }}" class="eventi">
+  <div class="container narrow">
+
+    <h2>{{ t.events_title }}</h2>
+
+    <div class="event-grid">
+      {% for evento in site.data.eventi %}
+      {% assign data_evento = evento.data | date: '%Y-%m-%d' %}
+      {% if data_evento >= oggi %}
+
+      {% if L == 'en' %}
+        {% assign ev_titolo = evento.titolo_en | default: evento.titolo %}
+        {% assign ev_luogo = evento.luogo_en | default: evento.luogo %}
+        {% assign ev_note = evento.note_en | default: evento.note %}
+      {% else %}
+        {% assign ev_titolo = evento.titolo %}
+        {% assign ev_luogo = evento.luogo %}
+        {% assign ev_note = evento.note %}
+      {% endif %}
+
+      <div class="event-row" data-date="{{ data_evento }}">
+
+        <!-- SINISTRA: immagine -->
+        <a href="{{ evento.mappa }}" target="_blank" rel="noopener noreferrer" class="event-image"
+           style="background-image:url('{{ evento.immagine }}')">
+
+          <div class="event-date">
+            <span class="day">{{ evento.data | date: "%d" }}</span>
+            {% assign mese_index = evento.data | date: "%m" | minus: 1 %}
+            <span class="month">{{ mesi[mese_index] }}</span>
+          </div>
+
+          <div class="event-title-overlay">
+            <h3>{{ ev_titolo }}</h3>
+          </div>
+
+        </a>
+
+        <!-- DESTRA: testo -->
+        <div class="event-info">
+          <div class="evento-data">
+            {% if L == 'en' %}{{ evento.data | date: "%-d %B %Y" }}{% else %}{{ evento.data | date: "%d.%m.%Y" }}{% endif %} · {{ t.at }} {{ evento.ora }}
+          </div>
+
+          <div class="evento-titolo">
+            {{ ev_titolo }}
+          </div>
+
+          <div class="evento-luogo">
+            {{ ev_luogo }} · 
+            <a href="{{ evento.mappa }}" target="_blank" rel="noopener noreferrer">{{ t.map }}</a>
+          </div>
+
+          <div class="evento-note">
+            {{ ev_note }}
+          </div>
+        </div>
+
+      </div>
+
+      {% endif %}
+      {% endfor %}
+    </div>
+
+    <p class="no-events"{% if eventi_in_programma > 0 %} hidden{% endif %}>{{ t.no_events }}</p>
+
+  </div>
+</section>

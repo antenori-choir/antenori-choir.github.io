@@ -2,6 +2,7 @@
 title: Antènori Band Experience
 layout: default
 permalink: /it/band/
+alt_url: /en/band/
 ---
 
 <link rel="preconnect" href="https://fonts.googleapis.com">

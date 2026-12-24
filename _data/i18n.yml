@@ -1,0 +1,60 @@
+# TESTI DELL'INTERFACCIA IN ITALIANO E INGLESE
+# Qui ci sono menu, piè di pagina, banner cookie e le etichette della sezione eventi.
+# Per cambiare una voce basta modificare il testo sotto la lingua giusta (it / en).
+# I testi delle pagine stanno invece nei file it/*.md ed en/*.md.
+
+it:
+  home_url: /it/
+  nav:
+    - label: HOME
+      url: /it/
+    - label: CHI SIAMO
+      url: /it/chi-siamo/
+    - label: MEDIA
+      url: /it/media/
+    - label: EVENTI
+      url: /it/#prossimi-eventi
+    - label: Altri Progetti
+      url: /it/band/
+  menu_label: Apri menu
+  description: Coro maschile di Padova
+  og_locale: it_IT
+  events_id: prossimi-eventi
+  events_title: Prossimi Eventi
+  no_events: Al momento non ci sono eventi in programma.
+  map: mappa
+  at: ore
+  months: [Gennaio, Febbraio, Marzo, Aprile, Maggio, Giugno, Luglio, Agosto, Settembre, Ottobre, Novembre, Dicembre]
+  tax_id: C.F.
+  powered_by: website powered by
+  cookie_text: Usiamo i cookie per migliorare questo sito.
+  cookie_accept: Accetta
+  cookie_decline: Rifiuta cookie analytics
+
+en:
+  home_url: /en/
+  nav:
+    - label: HOME
+      url: /en/
+    - label: ABOUT
+      url: /en/about/
+    - label: MEDIA
+      url: /en/media/
+    - label: EVENTS
+      url: /en/#upcoming-events
+    - label: Other Projects
+      url: /en/band/
+  menu_label: Open menu
+  description: Male voice choir from Padua
+  og_locale: en_GB
+  events_id: upcoming-events
+  events_title: Upcoming Events
+  no_events: There are no upcoming events at the moment.
+  map: map
+  at: at
+  months: [January, February, March, April, May, June, July, August, September, October, November, December]
+  tax_id: Tax ID
+  powered_by: website powered by
+  cookie_text: We use cookies to improve this site.
+  cookie_accept: Accept
+  cookie_decline: Decline analytics cookies

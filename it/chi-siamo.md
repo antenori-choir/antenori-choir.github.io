@@ -2,6 +2,7 @@
 layout: default
 title: Chi siamo
 permalink: /it/chi-siamo/
+alt_url: /en/about/
 ---
 
 <section>

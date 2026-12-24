@@ -1,12 +1,21 @@
+{% assign L = page.lang | default: 'it' %}
+{% assign t = site.data.i18n[L] %}
+{% if L == 'it' %}
+  {% assign it_url = page.url %}
+  {% assign en_url = page.alt_url | default: '/en/' %}
+{% else %}
+  {% assign en_url = page.url %}
+  {% assign it_url = page.alt_url | default: '/it/' %}
+{% endif %}
 <header class="site-header">
   <div class="container nav-container">
     
-    <a href="/it/" class="logo">
+    <a href="{{ t.home_url }}" class="logo">
       <img src="/assets/images/logo.png" alt="Antènori">
     </a>
 
     <!-- bottone hamburger (mobile) -->
-    <button class="nav-toggle" aria-label="Apri menu">
+    <button class="nav-toggle" aria-label="{{ t.menu_label }}">
       <span></span>
       <span></span>
       <span></span>
@@ -15,15 +24,18 @@
 
     <!-- menu -->
     <nav class="nav-menu">
-      <a href="/it/">HOME</a>
-      <a href="/it/chi-siamo/">CHI SIAMO</a>
-      <a href="/it/media/">MEDIA</a>
-      <a href="/it/#prossimi-eventi">EVENTI</a>
-      <a href="/it/band/">Altri Progetti</a>
+      {% for voce in t.nav %}
+      <a href="{{ voce.url }}">{{ voce.label }}</a>
+      {% endfor %}
     </nav>
 
-    <!-- BLOCCO DESTRO (serve per centrare il menu) -->
-    <div class="nav-right"></div>
+    <!-- BLOCCO DESTRO: selettore lingua -->
+    <div class="nav-right">
+      <div class="lang-switch" role="group" aria-label="Language">
+        <a href="{{ it_url }}" lang="it" hreflang="it" data-lang="it" title="Italiano"{% if L == 'it' %} class="active" aria-current="true"{% endif %}>IT</a>
+        <a href="{{ en_url }}" lang="en" hreflang="en" data-lang="en" title="English"{% if L == 'en' %} class="active" aria-current="true"{% endif %}>EN</a>
+      </div>
+    </div>
 
   </div>
 </header>

@@ -1,12 +1,14 @@
+{% assign L = page.lang | default: 'it' %}
+{% assign t = site.data.i18n[L] %}
 <div id="cookie-banner" class="cookie-banner" hidden>
   <button
     type="button"
     class="cookie-close"
     data-cookie-choice="declined"
-    aria-label="Rifiuta cookie analytics"
+    aria-label="{{ t.cookie_decline }}"
   >×</button>
-  <p>Usiamo i cookie per migliorare questo sito.</p>
+  <p>{{ t.cookie_text }}</p>
   <div class="cookie-actions">
-    <button type="button" class="cookie-accept" data-cookie-choice="accepted">Accetta</button>
+    <button type="button" class="cookie-accept" data-cookie-choice="accepted">{{ t.cookie_accept }}</button>
   </div>
 </div>

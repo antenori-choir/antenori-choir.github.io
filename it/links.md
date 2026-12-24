@@ -1,6 +1,7 @@
 ---
 layout: default
 title: Links
+lang: en
 linktree: true
 ---
 

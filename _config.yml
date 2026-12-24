@@ -16,3 +16,11 @@ defaults:
       path: ""
     values:
       layout: default
+  - scope:
+      path: "it"
+    values:
+      lang: it
+  - scope:
+      path: "en"
+    values:
+      lang: en

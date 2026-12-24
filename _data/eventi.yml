@@ -5,6 +5,8 @@
 # - Attenzione agli spazi
 # - Gli eventi vengono mostrati nell'ordine in cui sono scritti qui sotto
 # - Gli eventi con data passata NON vengono mostrati automaticamente (non serve cancellarli)
+# - Per la versione inglese del sito si possono aggiungere i campi titolo_en, luogo_en e note_en
+#   (se mancano, il sito inglese usa i testi italiani)
 # n.b. il campo immagine prende le immagini precaricate nel sito, sono in totale 7 e seguono il nome in ordine crescente (evento-1.jpg, evento-2.jpg...)
 
 # data: 2026-06-12
@@ -19,23 +21,32 @@
 - data: 2026-12-20
   ora: "12:00"
   titolo: "Concerto di Natale"
+  titolo_en: "Christmas Concert"
   luogo: "Chiesa di San Giorgio dei Greci, Sestiere Castello 3422, Venezia"
+  luogo_en: "Church of San Giorgio dei Greci, Sestiere Castello 3422, Venice"
   mappa: "https://www.google.com/maps/search/?api=1&query=Chiesa+di+San+Giorgio+dei+Greci+Venezia"
   note: "Concerto di Natale del coro Gli Antènori.<br>Inizio alle ore 12:00, al termine della messa.<br>Ingresso da Calle della Madonna. Ingresso gratuito."
+  note_en: "Christmas concert by the choir Gli Antènori.<br>Starts at 12:00, after Mass.<br>Entrance from Calle della Madonna. Free admission."
   immagine: "/assets/images/evento-5.jpg"
 
 - data: 2027-04-16
   ora: "20:30"
   titolo: "Meridiani Paralleli Festival"
+  titolo_en: "Meridiani Paralleli Festival"
   luogo: "Oratorio di San Giorgio, Piazza del Santo, Padova"
+  luogo_en: "Oratory of San Giorgio, Piazza del Santo, Padua"
   mappa: "https://www.google.com/maps/search/?api=1&query=Oratorio+di+San+Giorgio+Piazza+del+Santo+Padova"
   note: "Concerto del coro Gli Antènori nell'ambito del Meridiani Paralleli Festival.<br>Inizio alle ore 20:30."
+  note_en: "Concert by the choir Gli Antènori as part of the Meridiani Paralleli Festival.<br>Starts at 20:30."
   immagine: "/assets/images/evento-6.jpg"
 
 - data: 2026-11-28
   ora: "16:30"
   titolo: "Gli Antènori al Natale delle Meraviglie"
+  titolo_en: "Gli Antènori at Natale delle Meraviglie"
   luogo: "Piazza della Libertà, San Marino"
+  luogo_en: "Piazza della Libertà, San Marino"
   mappa: "https://www.google.com/maps/search/?api=1&query=Piazza+della+Libert%C3%A0+San+Marino"
   note: "Concerto nell'ambito del festival 'Il Natale delle Meraviglie' 2026-2027. Appuntamento alle 16:30 in Piazza della Libertà a San Marino."
+  note_en: "Concert as part of the festival 'Il Natale delle Meraviglie' 2026-2027. Meet at 16:30 in Piazza della Libertà, San Marino."
   immagine: "/assets/images/evento-3.jpg"

@@ -1,6 +1,7 @@
 ---
 title: Home
 layout: default
+alt_url: /en/
 ---
 
 <section class="hero" style="background-image:url('/assets/images/hero.jpg')"></section>
@@ -48,74 +49,7 @@ layout: default
 </section>
 
 
-{% assign oggi = 'now' | date: '%Y-%m-%d' %}
-{% assign mesi = 'Gennaio,Febbraio,Marzo,Aprile,Maggio,Giugno,Luglio,Agosto,Settembre,Ottobre,Novembre,Dicembre' | split: ',' %}
-{% assign eventi_in_programma = 0 %}
-{% for evento in site.data.eventi %}
-  {% assign data_evento = evento.data | date: '%Y-%m-%d' %}
-  {% if data_evento >= oggi %}
-    {% assign eventi_in_programma = eventi_in_programma | plus: 1 %}
-  {% endif %}
-{% endfor %}
-
-<section id="prossimi-eventi" class="eventi">
-  <div class="container narrow">
-
-    <h2>Prossimi Eventi</h2>
-
-    <div class="event-grid">
-      {% for evento in site.data.eventi %}
-      {% assign data_evento = evento.data | date: '%Y-%m-%d' %}
-      {% if data_evento >= oggi %}
-
-      <div class="event-row" data-date="{{ data_evento }}">
-
-        <!-- SINISTRA: immagine -->
-        <a href="{{ evento.mappa }}" target="_blank" rel="noopener noreferrer" class="event-image"
-           style="background-image:url('{{ evento.immagine }}')">
-
-          <div class="event-date">
-            <span class="day">{{ evento.data | date: "%d" }}</span>
-            {% assign mese_index = evento.data | date: "%m" | minus: 1 %}
-            <span class="month">{{ mesi[mese_index] }}</span>
-          </div>
-
-          <div class="event-title-overlay">
-            <h3>{{ evento.titolo }}</h3>
-          </div>
-
-        </a>
-
-        <!-- DESTRA: testo -->
-        <div class="event-info">
-          <div class="evento-data">
-            {{ evento.data | date: "%d.%m.%Y" }} · ore {{ evento.ora }}
-          </div>
-
-          <div class="evento-titolo">
-            {{ evento.titolo }}
-          </div>
-
-          <div class="evento-luogo">
-            {{ evento.luogo }} · 
-            <a href="{{ evento.mappa }}" target="_blank" rel="noopener noreferrer">mappa</a>
-          </div>
-
-          <div class="evento-note">
-            {{ evento.note }}
-          </div>
-        </div>
-
-      </div>
-
-      {% endif %}
-      {% endfor %}
-    </div>
-
-    <p class="no-events"{% if eventi_in_programma > 0 %} hidden{% endif %}>Al momento non ci sono eventi in programma.</p>
-
-  </div>
-</section>
+{% include events.html %}
 
 <!-- SEZIONE IMMERSIVA (disabilitata)
 <section class="immersive" style="background-image:url('/assets/images/section.jpg')"></section>

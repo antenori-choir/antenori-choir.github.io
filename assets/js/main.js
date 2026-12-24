@@ -85,13 +85,13 @@ if (cookieBanner) {
 
 
 // ===== SMOOTH SCROLL =====
-document.querySelectorAll('a[href^="/#"], a[href^="/it/#"]').forEach(link => {
+document.querySelectorAll('a[href^="/#"], a[href^="/it/#"], a[href^="/en/#"]').forEach(link => {
   link.addEventListener('click', function(e) {
     const href = this.getAttribute('href');
 
-    // se NON siamo in home, lascia comportamento normale
-    if (!window.location.pathname.includes('/it/') || href.startsWith('/it/#')) {
-      // siamo già in /it/ oppure torniamo lì → gestiamo scroll
+    // se NON siamo in una pagina del sito, lascia comportamento normale
+    if (!/^\/(it|en)\//.test(window.location.pathname) || /^\/(it|en)\/#/.test(href)) {
+      // siamo già in /it/ o /en/ oppure torniamo lì: gestiamo lo scroll
       e.preventDefault();
 
       const id = href.split('#')[1];
@@ -109,3 +109,10 @@ document.querySelectorAll('a[href^="/#"], a[href^="/it/#"]').forEach(link => {
 });
 
 
+// ===== SELETTORE LINGUA =====
+// ricorda l'ultima lingua scelta: la usa la pagina iniziale (/) per reindirizzare
+document.querySelectorAll('.lang-switch a').forEach(link => {
+  link.addEventListener('click', () => {
+    try { localStorage.setItem('lang', link.dataset.lang); } catch (e) {}
+  });
+});

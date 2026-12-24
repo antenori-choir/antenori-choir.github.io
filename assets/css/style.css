@@ -113,9 +113,40 @@ p {
   opacity: 1;
 }
 
-/* spazio a destra */
+/* a destra: selettore lingua */
 .nav-right {
   flex: 0.1;
+  display: flex;
+  justify-content: flex-end;
+  white-space: nowrap;
+  margin-left: 30px;
+}
+
+.lang-switch {
+  display: inline-flex;
+  border: 1px solid rgba(255,255,255,0.35);
+  border-radius: 999px;
+  overflow: hidden;
+  font-size: 12px;
+  letter-spacing: 0.08em;
+}
+
+.lang-switch a {
+  color: #fff;
+  opacity: 0.7;
+  padding: 5px 11px;
+  line-height: 1;
+}
+
+.lang-switch a:hover {
+  opacity: 1;
+}
+
+.lang-switch a.active {
+  background: #fff;
+  color: #2b2b2b;
+  opacity: 1;
+  font-weight: 600;
 }
 
 /* hamburger (visibile da tablet in giù) */
@@ -949,6 +980,14 @@ p {
 
   .nav-toggle {
     display: flex;
+    order: 3;
+  }
+
+  .nav-right {
+    order: 2;
+    flex: 0 0 auto;
+    margin-left: 0;
+    margin-right: 16px;
   }
 
   .nav-menu {

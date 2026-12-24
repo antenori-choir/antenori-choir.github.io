@@ -2,6 +2,7 @@
 layout: default
 title: Side Projects
 permalink: /it/projects/
+alt_url: /en/projects/
 ---
 
 <section class="hero-small">
