@@ -7,7 +7,7 @@
 # - title: il titolo da mostrare sotto la miniatura (se vuoto non compare)
 videos:
   - id: pOLfMdJBk9w
-    title: ""
+    title: "The Seed (Aurora) · arr. F. Valandro"
   - id: Wpz74tFoUWI
     title: ""
 
@@ -18,11 +18,11 @@ releases:
   - title: Tales II
     year: 2025
     image: tales2.jpg
-    url: https://open.spotify.com/intl-it/artist/2gCHa0jcrMyr2EAPoE8W5P
+    url: https://open.spotify.com/album/1WEpmV9tMwdaT96i03Z16C
   - title: Daûr San Pieri
     year: 2023
     image: daursanpieri.jpg
-    url: https://open.spotify.com/intl-it/artist/2gCHa0jcrMyr2EAPoE8W5P
+    url: https://open.spotify.com/album/1Sc6VeJON2M4J8jxHGd0Hp
 
 # SEGUICI
 follow:
