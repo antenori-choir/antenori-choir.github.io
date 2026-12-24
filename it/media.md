@@ -25,25 +25,6 @@ permalink: /it/media/
         </div>
       {% endfor %}
   </div>
-<!--
-<p class="cta-center buttons-inline">
-  <a href="https://open.spotify.com/intl-it/artist/2gCHa0jcrMyr2EAPoE8W5P" target="_blank" rel="noopener noreferrer" class="btn-minimal">
-    Spotify
-  </a>
-
-    <a href="https://music.youtube.com/@antenori_ita" target="_blank" rel="noopener noreferrer" class="btn-minimal">
-    YouTube Music
-    </a>
-
-     <a href="https://music.apple.com/fr/artist/ant%C3%A8nori/1645025557" target="_blank" rel="noopener noreferrer" class="btn-minimal">
-    Apple Music
-    </a>
-
-    <a href="https://tidal.com/artist/34170256" target="_blank" rel="noopener noreferrer" class="btn-minimal">
-    Tidal
-    </a>
-    </p>
--->
   </div>
 </section>
 
@@ -85,17 +66,10 @@ permalink: /it/media/
 
     <h2>Video</h2>
 
-    <!--
-    <p class="cta-center">
-      <a href="https://www.youtube.com/@gliantenoripadova7364" target="_blank" rel="noopener noreferrer" class="btn-minimal">
-        YouTube Video
-      </a>
-    </p>
-    -->
 
   </div>
 
-  <a class="media-video-card" href="https://www.youtube.com/@gliantenoripadova7364" target="_blank" rel="noopener noreferrer">
+  <a class="media-video-card" href="https://www.youtube.com/@antenori_ita" target="_blank" rel="noopener noreferrer">
 
   <div class="media-video-inner">
 

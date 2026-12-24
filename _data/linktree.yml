@@ -1,5 +1,4 @@
 title: Antènori
-description: Coro di voci maschili di Padova
 
 links:
   - label: Website
@@ -30,10 +29,6 @@ links:
     url: mailto:corogliantenori@gmail.com
     icon: email.svg
   
-  - label: Antènori Band Experience
-    url: https://coroantenori.it/it/band/
-    icon: band_logo3.png
-
   - label: SUPPORT US
     url: /it/chi-siamo/#supportaci
     icon: cuore.svg
