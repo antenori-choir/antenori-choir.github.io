@@ -804,7 +804,7 @@ p {
 .linktree-logo {
   width: 300px;
   margin-bottom: -20px;
-  margin-top: -30px;
+  margin-top: -6px;
 }
 
 .linktree-header {
@@ -873,10 +873,10 @@ p {
 .linktree-section-title {
   margin: 22px 0 -2px;
   font-size: 13px;
-  font-weight: 600;
+  font-weight: 800;
   letter-spacing: 0.16em;
   text-transform: uppercase;
-  color: #666;
+  color: #1a1a1a;
 }
 
 .linktree-item-featured {
