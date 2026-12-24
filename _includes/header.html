@@ -31,10 +31,11 @@
 
     <!-- BLOCCO DESTRO: selettore lingua -->
     <div class="nav-right">
-      <div class="lang-switch" role="group" aria-label="Language">
-        <a href="{{ it_url }}" lang="it" hreflang="it" data-lang="it" title="Italiano"{% if L == 'it' %} class="active" aria-current="true"{% endif %}>IT</a>
-        <a href="{{ en_url }}" lang="en" hreflang="en" data-lang="en" title="English"{% if L == 'en' %} class="active" aria-current="true"{% endif %}>EN</a>
-      </div>
+      {% if L == 'it' %}
+      <a class="lang-switch" href="{{ en_url }}" lang="en" hreflang="en" data-lang="en" aria-label="{{ t.lang_switch_label }}" title="{{ t.lang_switch_label }}"><span class="active">IT</span><span>EN</span></a>
+      {% else %}
+      <a class="lang-switch" href="{{ it_url }}" lang="it" hreflang="it" data-lang="it" aria-label="{{ t.lang_switch_label }}" title="{{ t.lang_switch_label }}"><span>IT</span><span class="active">EN</span></a>
+      {% endif %}
     </div>
 
   </div>

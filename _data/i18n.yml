@@ -17,6 +17,7 @@ it:
     - label: Altri Progetti
       url: /it/band/
   menu_label: Apri menu
+  lang_switch_label: Switch to English
   description: Coro maschile di Padova
   og_locale: it_IT
   events_id: prossimi-eventi
@@ -45,6 +46,7 @@ en:
     - label: Other Projects
       url: /en/band/
   menu_label: Open menu
+  lang_switch_label: Passa all'italiano
   description: Male voice choir from Padua
   og_locale: en_GB
   events_id: upcoming-events

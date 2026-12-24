@@ -111,7 +111,7 @@ document.querySelectorAll('a[href^="/#"], a[href^="/it/#"], a[href^="/en/#"]').f
 
 // ===== SELETTORE LINGUA =====
 // ricorda l'ultima lingua scelta: la usa la pagina iniziale (/) per reindirizzare
-document.querySelectorAll('.lang-switch a').forEach(link => {
+document.querySelectorAll('a.lang-switch').forEach(link => {
   link.addEventListener('click', () => {
     try { localStorage.setItem('lang', link.dataset.lang); } catch (e) {}
   });

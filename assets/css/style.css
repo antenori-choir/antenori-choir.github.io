@@ -129,20 +129,20 @@ p {
   overflow: hidden;
   font-size: 12px;
   letter-spacing: 0.08em;
+  color: #fff;
 }
 
-.lang-switch a {
-  color: #fff;
+.lang-switch span {
   opacity: 0.7;
   padding: 5px 11px;
   line-height: 1;
 }
 
-.lang-switch a:hover {
+.lang-switch:hover span {
   opacity: 1;
 }
 
-.lang-switch a.active {
+.lang-switch span.active {
   background: #fff;
   color: #2b2b2b;
   opacity: 1;
