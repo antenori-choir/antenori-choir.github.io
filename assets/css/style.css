@@ -776,10 +776,8 @@ p {
   margin-top: -30px;
 }
 
-.linktree-header p {
-  font-size: 20px;
-  color: #666;
-  margin-bottom: 25px;
+.linktree-header {
+  margin-bottom: 35px;
 }
 
 .linktree-links {
