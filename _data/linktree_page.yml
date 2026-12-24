@@ -13,16 +13,36 @@ videos:
 
 channel_url: https://www.youtube.com/@antenori_ita?sub_confirmation=1
 
-# DISCHI (immagini in /assets/images/)
-releases:
-  - title: Tales II
-    year: 2025
-    image: tales2.jpg
-    url: https://open.spotify.com/album/1WEpmV9tMwdaT96i03Z16C
-  - title: Daûr San Pieri
-    year: 2023
-    image: daursanpieri.jpg
-    url: https://open.spotify.com/album/1Sc6VeJON2M4J8jxHGd0Hp
+# DISCHI: non servono qui, la sezione Listen legge tutti gli album da albums.yml
+# (dal più recente al meno recente), quindi basta aggiungere l'album là.
+
+# BARRA CON LE ICONE (sotto il logo). Solo i servizi di cui abbiamo un link nostro.
+# Per aggiungerne uno: label, url e icona (file in /assets/images/)
+social:
+  - label: Instagram
+    url: https://www.instagram.com/gli_antenori
+    icon: instagram.svg
+  - label: Facebook
+    url: https://www.facebook.com/gliantenori/
+    icon: facebook.svg
+  - label: TikTok
+    url: https://www.tiktok.com/@antenori_coro
+    icon: tiktok.svg
+  - label: YouTube
+    url: https://www.youtube.com/@antenori_ita
+    icon: youtube.svg
+  - label: Spotify
+    url: https://open.spotify.com/artist/2gCHa0jcrMyr2EAPoE8W5P
+    icon: spotify.svg
+  - label: Apple Music
+    url: https://music.apple.com/fr/artist/ant%C3%A8nori/1645025557
+    icon: applemusic.svg
+  - label: YouTube Music
+    url: https://music.youtube.com/@antenori_ita
+    icon: youtubemusic.svg
+  - label: Tidal
+    url: https://tidal.com/artist/34170256
+    icon: tidal.svg
 
 # SEGUICI
 follow:
@@ -32,9 +52,9 @@ follow:
   - label: TikTok
     url: https://www.tiktok.com/@antenori_coro
     icon: tiktok.svg
-  - label: YouTube Music
-    url: https://music.youtube.com/@antenori_ita
-    icon: youtubemusic.svg
+  - label: YouTube
+    url: https://www.youtube.com/@antenori_ita
+    icon: youtube.svg
 
 # SOSTIENICI E CONTATTI
 involved:

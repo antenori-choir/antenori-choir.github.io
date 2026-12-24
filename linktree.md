@@ -25,6 +25,14 @@ permalink: /linktree/
       <img src="/assets/images/logo_nero_orizzontale.png" class="linktree-logo" alt="Antènori">
     </div>
 
+    <div class="linktree-social">
+      {% for item in d.social %}
+      <a href="{{ item.url }}" target="_blank" rel="noopener noreferrer" aria-label="{{ item.label }}" title="{{ item.label }}">
+        <img src="/assets/images/{{ item.icon }}" alt="">
+      </a>
+      {% endfor %}
+    </div>
+
     <div class="linktree-links">
 
       <a href="/" class="linktree-item">
@@ -36,7 +44,7 @@ permalink: /linktree/
       <a href="/en/#upcoming-events" class="linktree-item linktree-item-featured">
         <span class="linktree-item-text">
           <span class="linktree-item-label">Next concert</span>
-          <span class="linktree-item-sub">{{ prossimo.titolo_en | default: prossimo.titolo }} · {{ prossimo.data | date: "%-d %b %Y" }}</span>
+          <span class="linktree-item-sub">{{ prossimo.titolo_en | default: prossimo.titolo }}<br>{{ prossimo.data | date: "%-d %B %Y" }}</span>
         </span>
       </a>
       {% endif %}
@@ -60,12 +68,13 @@ permalink: /linktree/
 
       <h2 class="linktree-section-title">Listen</h2>
 
-      {% for release in d.releases %}
-      <a href="{{ release.url }}" class="linktree-release" target="_blank" rel="noopener noreferrer">
-        <img src="/assets/images/{{ release.image }}" alt="" loading="lazy">
+      {% assign album_ordinati = site.data.albums | sort: 'year' | reverse %}
+      {% for album in album_ordinati %}
+      <a href="{{ album.link }}" class="linktree-release" target="_blank" rel="noopener noreferrer">
+        <img src="{{ album.image }}" alt="" loading="lazy">
         <span class="linktree-release-text">
-          <span class="linktree-release-title">{{ release.title }}</span>
-          <span class="linktree-release-sub">{{ release.year }} · Spotify</span>
+          <span class="linktree-release-title">{{ album.title }}</span>
+          <span class="linktree-release-sub">{{ album.year }} · Spotify</span>
         </span>
       </a>
       {% endfor %}

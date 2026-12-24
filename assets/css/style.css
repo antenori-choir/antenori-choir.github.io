@@ -846,6 +846,30 @@ p {
 }
 
 /* nuova pagina linktree: titoli di sezione, video, dischi */
+/* barra con le icone dei canali */
+.linktree-social {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px 14px;
+  margin: 0 0 26px;
+}
+
+.linktree-social a {
+  display: block;
+  line-height: 0;
+  transition: opacity 0.2s ease;
+}
+
+.linktree-social a:hover {
+  opacity: 0.6;
+}
+
+.linktree-social img {
+  width: 28px;
+  height: 28px;
+}
+
 .linktree-section-title {
   margin: 22px 0 -2px;
   font-size: 13px;
@@ -888,7 +912,9 @@ p {
 
 .linktree-video {
   display: block;
-  text-align: left;
+  width: 78%;
+  margin: 0 auto;
+  text-align: center;
 }
 
 .linktree-video-thumb {
