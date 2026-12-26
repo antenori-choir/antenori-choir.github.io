@@ -44,7 +44,7 @@ description: "Information, videos and downloadable materials for organisers of c
         <dt>Stage space</dt>
         <dd>About 8 × 5 m (minimum 6 × 4 m) unamplified, 8 × 6 m amplified</dd>
         <dt>Amplification</dt>
-        <dd>For open-air concerts: 4 microphones and 2 monitors, see the <a href="/assets/materiali/antenori-tech-rider.pdf" class="text-link" target="_blank" rel="noopener">tech rider</a></dd>
+        <dd>Not normally needed indoors. Outdoors: 4 microphones and 2 monitors, see the <a href="/assets/materiali/antenori-tech-rider.pdf" class="text-link" target="_blank" rel="noopener">tech rider</a></dd>
         <dt>Based in</dt>
         <dd>Padua, Italy</dd>
       </dl>

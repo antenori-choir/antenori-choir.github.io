@@ -44,7 +44,7 @@ description: "Informazioni, video e materiali da scaricare per chi organizza con
         <dt>Spazio scenico</dt>
         <dd>Circa 8 × 5 m (minimo 6 × 4 m) senza amplificazione, 8 × 6 m con amplificazione</dd>
         <dt>Amplificazione</dt>
-        <dd>Per i concerti all’aperto: 4 microfoni e 2 monitor, come da <a href="/assets/materiali/antenori-scheda-tecnica.pdf" class="text-link" target="_blank" rel="noopener">scheda tecnica</a></dd>
+        <dd>Al chiuso di norma non è necessaria. All’aperto: 4 microfoni e 2 monitor, come da <a href="/assets/materiali/antenori-scheda-tecnica.pdf" class="text-link" target="_blank" rel="noopener">scheda tecnica</a></dd>
         <dt>Sede</dt>
         <dd>Padova</dd>
       </dl>
