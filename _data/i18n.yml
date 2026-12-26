@@ -14,12 +14,15 @@ it:
       url: /it/media/
     - label: EVENTI
       url: /it/#prossimi-eventi
-    - label: Altri Progetti
-      url: /it/band/
   menu_label: Apri menu
   lang_switch_label: Switch to English
   description: Coro maschile di Padova
   og_locale: it_IT
+  tagline: coro di voci maschili di Padova
+  btn_concert: Prossimo concerto
+  btn_listen: Ascoltaci
+  media_url: /it/media/
+  all_videos: Tutti i video su YouTube
   events_id: prossimi-eventi
   events_title: Prossimi Eventi
   no_events: Al momento non ci sono eventi in programma.
@@ -43,12 +46,15 @@ en:
       url: /en/media/
     - label: EVENTS
       url: /en/#upcoming-events
-    - label: Other Projects
-      url: /en/band/
   menu_label: Open menu
   lang_switch_label: Passa all'italiano
   description: Male voice choir from Padua
   og_locale: en_GB
+  tagline: male voice choir from Padua
+  btn_concert: Next concert
+  btn_listen: Listen to us
+  media_url: /en/media/
+  all_videos: All videos on YouTube
   events_id: upcoming-events
   events_title: Upcoming Events
   no_events: There are no upcoming events at the moment.

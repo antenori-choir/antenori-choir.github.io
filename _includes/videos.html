@@ -1,0 +1,15 @@
+{% assign L = page.lang | default: 'it' %}
+{% assign t = site.data.i18n[L] %}
+<!-- i video si cambiano in _data/linktree_page.yml: sono gli stessi della pagina links -->
+<div class="container video-grid">
+  {% for video in site.data.linktree_page.videos %}
+  <a href="https://www.youtube.com/watch?v={{ video.id }}" class="video-card" target="_blank" rel="noopener noreferrer">
+    <span class="linktree-video-thumb">
+      <img src="https://i.ytimg.com/vi/{{ video.id }}/hqdefault.jpg" alt="" loading="lazy">
+      <span class="linktree-play" aria-hidden="true"></span>
+    </span>
+    <span class="video-card-title">{{ video.title | default: 'YouTube' }}</span>
+  </a>
+  {% endfor %}
+</div>
+<p class="video-all"><a href="https://www.youtube.com/@antenori_ita" class="text-link" target="_blank" rel="noopener noreferrer">{{ t.all_videos }}</a></p>

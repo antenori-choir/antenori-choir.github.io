@@ -3,6 +3,7 @@ title: Antènori Band Experience
 layout: default
 permalink: /it/band/
 alt_url: /en/band/
+description: "Antènori Band Experience, il lato rock del coro Antènori di Padova: novanta minuti di musica dal vivo per feste, matrimoni, piazze ed eventi."
 ---
 
 <link rel="preconnect" href="https://fonts.googleapis.com">

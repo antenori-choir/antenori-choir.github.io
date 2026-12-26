@@ -3,6 +3,7 @@ layout: default
 title: Side Projects
 permalink: /it/projects/
 alt_url: /en/projects/
+description: "I progetti musicali nati attorno al coro Antènori di Padova: la band e le registrazioni."
 ---
 
 <section class="hero-small">

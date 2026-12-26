@@ -3,6 +3,7 @@ layout: default
 title: Chi siamo
 permalink: /it/chi-siamo/
 alt_url: /en/about/
+description: "Storia, direttore e coristi degli Antènori, coro maschile nato a Padova nel 2016. Come sostenere il coro con il 5x1000 o una donazione."
 ---
 
 <section>
@@ -11,7 +12,7 @@ alt_url: /en/about/
   <img src="/assets/images/logo_nero_orizzontale.png" alt="Antènori" class="logo-chi-siamo">
     <h2>Biografia</h2>
     <p class="text-justify">
-      Il Coro “Antènori” è un ensemble vocale a voci maschili con sede a Padova, fondato nel 2016 all’interno del Coro Tre Pini. Oggi è attivo come associazione di promozione sociale (APS), iscritta al RUNTS. Il gruppo è composto da circa 30 coristi e sviluppa un percorso musicale fortemente legato al canto popolare, genere di grande ricchezza espressiva che il coro interpreta in una chiave contemporanea, mantenendone autenticità e forza comunicativa. Il repertorio comprende principalmente canti popolari italiani, brani irlandesi e sea shanties, accanto a incursioni nella musica rinascimentale e sacra.<br>Nel 2022 il coro ha pubblicato il suo primo album, Tales, seguito da Tales II nel 2025.<br>Nel 2024 ha partecipato al 12° Festival della Coralità Veneta, ottenendo il 1° premio nella categoria “Composizioni ed Elaborazioni di Ispirazione Popolare”, il Premio della Critica “Carlo Bologna” e il premio per la Migliore Interpretazione con il brano “Ai Preat la Biele Stele” armonizzato da F. Valandro.
+      Il Coro “Antènori” è un ensemble vocale a voci maschili con sede a Padova, fondato nel 2016 all’interno del Coro Tre Pini. Oggi è attivo come associazione di promozione sociale (APS), iscritta al RUNTS. Il gruppo è composto da circa 30 coristi e sviluppa un percorso musicale fortemente legato al canto popolare, genere di grande ricchezza espressiva che il coro interpreta in una chiave contemporanea, mantenendone autenticità e forza comunicativa. Il repertorio comprende principalmente canti popolari italiani, brani irlandesi e sea shanties, accanto a incursioni nella musica rinascimentale e sacra.<br>Nel 2022 il coro ha pubblicato il suo primo album, Tales, seguito da Tales II nel 2025.<br>Nel 2024 ha partecipato al 12° Festival della Coralità Veneta, ottenendo il 1° premio nella categoria “Composizioni ed Elaborazioni di Ispirazione Popolare”, il Premio della Critica “Carlo Bologna” e il premio per la Migliore Interpretazione con il brano “Ai Preat la Biele Stele” armonizzato da F. Valandro.<br>Dall’esperienza del coro è nata anche la <a href="/it/band/" class="text-link">Antènori Band Experience</a>, il suo lato rock.
     </p>
   </div>
 </section>

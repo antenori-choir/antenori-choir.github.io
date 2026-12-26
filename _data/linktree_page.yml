@@ -2,7 +2,7 @@
 # Per cambiare un video, un disco o un pulsante basta modificare qui sotto.
 # Il pulsante "Next concert" invece è automatico: legge il primo evento in programma da eventi.yml.
 
-# VIDEO
+# VIDEO (compaiono anche nella pagina Media, in italiano e in inglese)
 # - id: la parte finale dell'indirizzo YouTube (youtube.com/watch?v=QUESTA_PARTE)
 # - title: il titolo da mostrare sotto la miniatura (se vuoto non compare)
 videos:

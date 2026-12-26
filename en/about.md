@@ -3,6 +3,7 @@ layout: default
 title: About
 permalink: /en/about/
 alt_url: /it/chi-siamo/
+description: "History, conductor and singers of Antènori, a male voice choir founded in Padua, Italy, in 2016, and how to support the choir."
 ---
 
 <section>
@@ -11,7 +12,7 @@ alt_url: /it/chi-siamo/
   <img src="/assets/images/logo_nero_orizzontale.png" alt="Antènori" class="logo-chi-siamo">
     <h2>Biography</h2>
     <p class="text-justify">
-      The “Antènori” Choir is a male-voice vocal ensemble based in Padua, founded in 2016 within the Coro Tre Pini. Today it operates as a social promotion association (APS), registered in the RUNTS, the Italian national register of third-sector organisations. The group has about 30 singers and follows a musical path closely tied to folk song, a genre of great expressive richness that the choir interprets in a contemporary key, preserving its authenticity and communicative power. The repertoire consists mainly of Italian folk songs, Irish songs and sea shanties, alongside excursions into Renaissance and sacred music.<br>In 2022 the choir released its first album, Tales, followed by Tales II in 2025.<br>In 2024 it took part in the 12th Festival della Coralità Veneta, winning 1st prize in the category “Compositions and Arrangements Inspired by Folk Tradition”, the “Carlo Bologna” Critics' Award and the award for Best Interpretation with the piece “Ai Preat la Biele Stele”, harmonised by F. Valandro.
+      The “Antènori” Choir is a male-voice vocal ensemble based in Padua, founded in 2016 within the Coro Tre Pini. Today it operates as a social promotion association (APS), registered in the RUNTS, the Italian national register of third-sector organisations. The group has about 30 singers and follows a musical path closely tied to folk song, a genre of great expressive richness that the choir interprets in a contemporary key, preserving its authenticity and communicative power. The repertoire consists mainly of Italian folk songs, Irish songs and sea shanties, alongside excursions into Renaissance and sacred music.<br>In 2022 the choir released its first album, Tales, followed by Tales II in 2025.<br>In 2024 it took part in the 12th Festival della Coralità Veneta, winning 1st prize in the category “Compositions and Arrangements Inspired by Folk Tradition”, the “Carlo Bologna” Critics' Award and the award for Best Interpretation with the piece “Ai Preat la Biele Stele”, harmonised by F. Valandro.<br>The choir has also given rise to the <a href="/en/band/" class="text-link">Antènori Band Experience</a>, its rock side.
     </p>
   </div>
 </section>

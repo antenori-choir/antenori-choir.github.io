@@ -2,6 +2,7 @@
 layout: default
 title: 10 Years
 permalink: /it/10years/
+description: "Programma, testi e traduzioni del concerto per i 10 anni degli Antènori, coro maschile di Padova."
 ---
 
 <section class="concert-program">

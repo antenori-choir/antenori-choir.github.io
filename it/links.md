@@ -3,6 +3,7 @@ layout: default
 title: Links
 lang: en
 linktree: true
+description: "Watch, listen and find the next concert of Antènori, male voice choir from Padua, Italy."
 ---
 
 {% assign d = site.data.linktree_page %}

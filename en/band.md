@@ -3,6 +3,7 @@ title: Antènori Band Experience
 layout: default
 permalink: /en/band/
 alt_url: /it/band/
+description: "Antènori Band Experience, the rock side of the Antènori choir from Padua: ninety minutes of live music for parties, weddings and events."
 ---
 
 <link rel="preconnect" href="https://fonts.googleapis.com">

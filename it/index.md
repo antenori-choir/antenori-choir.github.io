@@ -2,23 +2,21 @@
 title: Home
 layout: default
 alt_url: /en/
+description: "Antènori, coro di voci maschili di Padova diretto da Francesco Valandro: canto popolare, musica sacra e repertori internazionali. Prossimi concerti, video e dischi."
 ---
 
-<section class="hero" style="background-image:url('/assets/images/hero.jpg')"></section>
+{% include home-hero.html %}
 
-<section class="title-block centered">
+{% if concerti_in_programma > 0 %}{% include events.html %}{% endif %}
+
+<section class="awards">
   <div class="container narrow">
-    <h1>Antènori</h1>
-    <p>coro di voci maschili di Padova</p>
-  </div>
-</section>
-
-<section class="intro">
-  <div class="container narrow">
-    <p class="text-justify">
-          Formazione vocale a voci maschili nata nel 2016 a Padova, il Coro Antènori unisce canto popolare, musica sacra e repertori internazionali. Guidato dal maestro Francesco Valandro, sviluppa un suono contemporaneo radicato nella tradizione. Ha all’attivo concerti anche all’estero e la pubblicazione degli album Tales e Tales II. Nel 2024 ha ottenuto primo premio di categoria, della critica e miglior interpretazione al 12° Festival della Coralità Veneta.
-
-    </p>
+    <h2>Tre premi al 12° Festival della Coralità Veneta, 2024</h2>
+    <ul>
+      <li><strong>1° premio</strong> di categoria</li>
+      <li><strong>Premio della Critica</strong> “Carlo Bologna”</li>
+      <li><strong>Migliore</strong> interpretazione</li>
+    </ul>
   </div>
 </section>
 
@@ -29,6 +27,14 @@ alt_url: /en/
     </p>
     <p class="quote-author">
       -- Dino Bridda, Commissione Premio della Critica “Carlo Bologna”, 12° Festival della Coralità Veneta
+    </p>
+  </div>
+</section>
+
+<section class="intro">
+  <div class="container narrow">
+    <p>
+      Formazione vocale a voci maschili nata nel 2016 a Padova, il Coro Antènori unisce canto popolare, musica sacra e repertori internazionali. Guidato dal maestro Francesco Valandro, sviluppa un suono contemporaneo radicato nella tradizione. Ha all’attivo concerti anche all’estero e la pubblicazione degli album Tales e Tales II.
     </p>
   </div>
 </section>
@@ -48,8 +54,7 @@ alt_url: /en/
   </div>
 </section>
 
-
-{% include events.html %}
+{% unless concerti_in_programma > 0 %}{% include events.html %}{% endunless %}
 
 <!-- SEZIONE IMMERSIVA (disabilitata)
 <section class="immersive" style="background-image:url('/assets/images/section.jpg')"></section>

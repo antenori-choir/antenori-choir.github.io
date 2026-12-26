@@ -3,6 +3,7 @@ layout: default
 title: Media
 permalink: /it/media/
 alt_url: /en/media/
+description: "Ascolta e guarda gli Antènori: Tales, Tales II, i singoli, i video e le registrazioni del coro maschile di Padova."
 ---
 <section>
   <div class="container narrow">
@@ -70,25 +71,7 @@ alt_url: /en/media/
 
   </div>
 
-  <a class="media-video-card" href="https://www.youtube.com/@antenori_ita" target="_blank" rel="noopener noreferrer">
-
-  <div class="media-video-inner">
-
-  <img src="/assets/images/backstage.jpg" alt="Video Coro Antènori">
-
-  <div class="media-video-overlay"></div>
-
-  <div class="media-video-content">
-        <img 
-          src="/assets/images/youtube2.png" 
-          alt="Play Video"
-          class="play-icon"
-        >
-      </div>
-
-    </div>
-
-  </a>
+  {% include videos.html %}
 </section>
 
 <section>

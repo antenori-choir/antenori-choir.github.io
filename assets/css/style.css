@@ -182,6 +182,113 @@ p {
    HOME
 ========================= */
 
+/* apertura: foto del coro con nome e pulsanti */
+.home-hero {
+  position: relative;
+}
+
+.home-hero-text {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  padding: 140px 20px 46px;
+  text-align: center;
+  background: linear-gradient(to top, rgba(0,0,0,0.82), rgba(0,0,0,0.55) 55%, rgba(0,0,0,0));
+}
+
+/* finche il banner dei cookie e aperto, alza il testo per non coprire i pulsanti */
+@media (min-width: 1025px) {
+  body:has(.cookie-banner:not([hidden])) .home-hero-text {
+    padding-bottom: 108px;
+  }
+}
+
+.home-hero-text h1 {
+  line-height: 1.05;
+  color: #fff;
+}
+
+.home-hero-text p {
+  margin: 6px 0 22px;
+  font-size: 20px;
+  color: #fff;
+}
+
+.home-hero-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+}
+
+.btn {
+  padding: 13px 26px;
+  border: 1.5px solid #fff;
+  border-radius: 999px;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.2;
+  color: #fff;
+}
+
+.btn-main {
+  background: #fff;
+  color: #151515;
+}
+
+.btn[hidden] {
+  display: none;
+}
+
+/* link dentro un testo */
+.text-link {
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+}
+
+/* premi */
+.awards {
+  margin-top: 60px;
+}
+
+.awards h2 {
+  margin: 0 0 22px;
+  font-size: 20px;
+  line-height: 1.35;
+  text-align: center;
+  text-wrap: balance;
+}
+
+.awards ul {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  border-top: 1px solid #151515;
+  border-bottom: 1px solid #151515;
+}
+
+.awards li {
+  padding: 18px 10px;
+  font-size: 15px;
+  line-height: 1.4;
+  text-align: center;
+  color: #444;
+}
+
+.awards li + li {
+  border-left: 1px solid #ddd;
+}
+
+.awards strong {
+  display: block;
+  font-size: 18px;
+  color: #151515;
+}
+
 .title-block {
   padding-top: 15px;
   padding-bottom: 0;
@@ -382,8 +489,10 @@ p {
 
 .logo-chi-siamo {
   display: block;
+  max-width: 100%;
   max-height: 100px;
   width: auto;
+  height: auto;
   margin: 50px auto 10px;
 }
 
@@ -425,56 +534,28 @@ p {
   margin: 80px 0;
 }
 
-.media-video-card {
-  display: block;
-}
-
-.media-video-inner {
-  position: relative;
+.video-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
   max-width: 900px;
-  height: 330px;
-  margin: 0 auto;
-  overflow: hidden;
-  border-radius: 24px;
 }
 
-.media-video-inner > img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
+.video-card {
   display: block;
-  transition: transform 0.7s ease;
+  text-align: center;
 }
 
-.media-video-overlay {
-  position: absolute;
-  inset: 0;
-  background: rgba(0,0,0,0.35);
-  transition: background 0.4s ease;
+.video-card-title {
+  display: block;
+  margin-top: 10px;
+  font-size: 16px;
+  color: #151515;
 }
 
-.media-video-content {
-  position: absolute;
-  inset: 0;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  z-index: 2;
-}
-
-.media-video-card:hover .media-video-inner > img {
-  transform: scale(1.06);
-}
-
-.media-video-card:hover .media-video-overlay {
-  background: rgba(0,0,0,0.18);
-}
-
-.play-icon {
-  width: 200px;
-  height: auto;
-  opacity: 0.9;
-  filter: brightness(0) invert(1);
+.video-all {
+  margin-top: 24px;
+  text-align: center;
 }
 
 .audio-block {
@@ -1183,6 +1264,37 @@ p {
     background-position: 55% 75%;
   }
 
+  /* apertura della home: il testo va sotto la foto, senza coprire i volti */
+  .home-hero {
+    padding: 0;
+  }
+
+  .home-hero-text {
+    position: static;
+    padding: 20px 20px 0;
+    background: none;
+  }
+
+  .home-hero-text h1 {
+    color: #000;
+  }
+
+  .home-hero-text p {
+    margin: 4px 0 18px;
+    font-size: 18px;
+    color: #555;
+  }
+
+  .btn {
+    border-color: #151515;
+    color: #151515;
+  }
+
+  .btn-main {
+    background: #151515;
+    color: #fff;
+  }
+
   /* eventi */
   .event-row {
     grid-template-columns: 145px 1fr;
@@ -1223,14 +1335,23 @@ p {
 @media (max-width: 768px) {
 
   /* media */
-  .play-icon {
-    width: 150px;
+
+  .video-grid {
+    grid-template-columns: 1fr;
+    max-width: 420px;
   }
 
-  .media-video-inner {
-    width: calc(100% - 30px);
-    height: 220px;
-    border-radius: 18px;
+  .awards ul {
+    grid-template-columns: 1fr;
+  }
+
+  .awards li {
+    padding: 12px 10px;
+  }
+
+  .awards li + li {
+    border-top: 1px solid #ddd;
+    border-left: 0;
   }
 
   /* 10 anni */

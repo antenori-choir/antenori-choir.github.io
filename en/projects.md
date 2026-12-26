@@ -3,6 +3,7 @@ layout: default
 title: Side Projects
 permalink: /en/projects/
 alt_url: /it/projects/
+description: "Music projects that grew around the Antènori choir from Padua: the band and the recordings."
 ---
 
 <section class="hero-small">

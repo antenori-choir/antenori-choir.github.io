@@ -2,23 +2,21 @@
 title: Home
 layout: default
 alt_url: /it/
+description: "Antènori, a male voice choir from Padua, Italy, conducted by Francesco Valandro: folk song, sacred music and international repertoire. Concerts, videos and recordings."
 ---
 
-<section class="hero" style="background-image:url('/assets/images/hero.jpg')"></section>
+{% include home-hero.html %}
 
-<section class="title-block centered">
+{% if concerti_in_programma > 0 %}{% include events.html %}{% endif %}
+
+<section class="awards">
   <div class="container narrow">
-    <h1>Antènori</h1>
-    <p>male voice choir from Padua</p>
-  </div>
-</section>
-
-<section class="intro">
-  <div class="container narrow">
-    <p class="text-justify">
-          A male-voice vocal ensemble founded in Padua in 2016, Coro Antènori blends folk song, sacred music and international repertoire. Led by maestro Francesco Valandro, it has developed a contemporary sound rooted in tradition. The choir has also performed abroad and has released the albums Tales and Tales II. In 2024 it won first prize in its category, the Critics' Award and the award for Best Interpretation at the 12th Festival della Coralità Veneta.
-
-    </p>
+    <h2>Three awards at the 12th Festival della Coralità Veneta, 2024</h2>
+    <ul>
+      <li><strong>1st prize</strong> in its category</li>
+      <li><strong>Critics' Award</strong> “Carlo Bologna”</li>
+      <li><strong>Best</strong> interpretation</li>
+    </ul>
   </div>
 </section>
 
@@ -29,6 +27,14 @@ alt_url: /it/
     </p>
     <p class="quote-author">
       -- Dino Bridda, Jury of the “Carlo Bologna” Critics' Award, 12th Festival della Coralità Veneta (translated from Italian)
+    </p>
+  </div>
+</section>
+
+<section class="intro">
+  <div class="container narrow">
+    <p>
+      A male-voice vocal ensemble founded in Padua in 2016, Coro Antènori blends folk song, sacred music and international repertoire. Led by maestro Francesco Valandro, it has developed a contemporary sound rooted in tradition. The choir has also performed abroad and has released the albums Tales and Tales II.
     </p>
   </div>
 </section>
@@ -48,8 +54,7 @@ alt_url: /it/
   </div>
 </section>
 
-
-{% include events.html %}
+{% unless concerti_in_programma > 0 %}{% include events.html %}{% endunless %}
 
 <!-- SEZIONE IMMERSIVA (disabilitata)
 <section class="immersive" style="background-image:url('/assets/images/section.jpg')"></section>

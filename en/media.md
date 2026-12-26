@@ -3,6 +3,7 @@ layout: default
 title: Media
 permalink: /en/media/
 alt_url: /it/media/
+description: "Listen to and watch Antènori: Tales, Tales II, singles, videos and recordings by the male voice choir from Padua, Italy."
 ---
 <section>
   <div class="container narrow">
@@ -70,25 +71,7 @@ alt_url: /it/media/
 
   </div>
 
-  <a class="media-video-card" href="https://www.youtube.com/@antenori_ita" target="_blank" rel="noopener noreferrer">
-
-  <div class="media-video-inner">
-
-  <img src="/assets/images/backstage.jpg" alt="Video Coro Antènori">
-
-  <div class="media-video-overlay"></div>
-
-  <div class="media-video-content">
-        <img 
-          src="/assets/images/youtube2.png" 
-          alt="Play Video"
-          class="play-icon"
-        >
-      </div>
-
-    </div>
-
-  </a>
+  {% include videos.html %}
 </section>
 
 <section>

@@ -27,6 +27,8 @@ eventRows.forEach(row => {
 });
 const noEvents = document.querySelector('.no-events');
 if (noEvents) noEvents.hidden = eventRows.some(row => !row.hidden);
+const nextConcert = document.querySelector('[data-next-concert]');
+if (nextConcert) nextConcert.hidden = !eventRows.some(row => !row.hidden);
 
 
 // ===== MENU HAMBURGER =====

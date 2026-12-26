@@ -1,0 +1,21 @@
+{% assign L = page.lang | default: 'it' %}
+{% assign t = site.data.i18n[L] %}
+{% assign oggi = 'now' | date: '%Y-%m-%d' %}
+{% assign concerti_in_programma = 0 %}
+{% for evento in site.data.eventi %}
+  {% assign data_evento = evento.data | date: '%Y-%m-%d' %}
+  {% if data_evento >= oggi %}
+    {% assign concerti_in_programma = concerti_in_programma | plus: 1 %}
+  {% endif %}
+{% endfor %}
+<section class="home-hero">
+  <div class="hero" style="background-image:url('/assets/images/hero.jpg')"></div>
+  <div class="home-hero-text">
+    <h1>Antènori</h1>
+    <p>{{ t.tagline }}</p>
+    <div class="home-hero-buttons">
+      {% if concerti_in_programma > 0 %}<a href="{{ t.home_url }}#{{ t.events_id }}" class="btn btn-main" data-next-concert>{{ t.btn_concert }}</a>{% endif %}
+      <a href="{{ t.media_url }}" class="btn">{{ t.btn_listen }}</a>
+    </div>
+  </div>
+</section>
