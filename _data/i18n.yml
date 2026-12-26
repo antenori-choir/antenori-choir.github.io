@@ -14,6 +14,8 @@ it:
       url: /it/media/
     - label: EVENTI
       url: /it/#prossimi-eventi
+    - label: ORGANIZZATORI
+      url: /it/organizzatori/
   menu_label: Apri menu
   lang_switch_label: Switch to English
   description: Coro maschile di Padova
@@ -46,6 +48,8 @@ en:
       url: /en/media/
     - label: EVENTS
       url: /en/#upcoming-events
+    - label: ORGANISERS
+      url: /en/organisers/
   menu_label: Open menu
   lang_switch_label: Passa all'italiano
   description: Male voice choir from Padua

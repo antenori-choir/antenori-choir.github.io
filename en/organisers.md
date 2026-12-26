@@ -90,6 +90,7 @@ description: "Information, videos and downloadable materials for organisers of c
   <div class="container narrow">
     <h2>Contact</h2>
     <p>For information and availability:</p>
-    <p><a href="mailto:corogliantenori@gmail.com?subject=Concert%20enquiry" class="text-link">corogliantenori@gmail.com</a></p>
+    <p><a href="mailto:corogliantenori@gmail.com?subject=Concert%20enquiry" class="text-link">corogliantenori@gmail.com</a><br>
+    President: <a href="tel:+393924527600" class="text-link">+39 392 452 7600</a></p>
   </div>
 </section>

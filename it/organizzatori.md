@@ -90,6 +90,7 @@ description: "Informazioni, video e materiali da scaricare per chi organizza con
   <div class="container narrow">
     <h2>Contatti</h2>
     <p>Per informazioni e disponibilità:</p>
-    <p><a href="mailto:corogliantenori@gmail.com?subject=Richiesta%20concerto" class="text-link">corogliantenori@gmail.com</a></p>
+    <p><a href="mailto:corogliantenori@gmail.com?subject=Richiesta%20concerto" class="text-link">corogliantenori@gmail.com</a><br>
+    Presidente: <a href="tel:+393924527600" class="text-link">+39 392 452 7600</a></p>
   </div>
 </section>
