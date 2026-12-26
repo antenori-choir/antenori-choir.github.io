@@ -42,7 +42,9 @@ description: "Information, videos and downloadable materials for organisers of c
         <dt>Discography</dt>
         <dd>Tales (2022), Tales II (2025)</dd>
         <dt>Stage space</dt>
-        <dd>About 8 × 5 m (minimum 6 × 4 m)</dd>
+        <dd>About 8 × 5 m (minimum 6 × 4 m) unamplified, 8 × 6 m amplified</dd>
+        <dt>Amplification</dt>
+        <dd>For open-air concerts: 4 microphones and 2 monitors, see the <a href="/assets/materiali/antenori-tech-rider.pdf" class="text-link" target="_blank" rel="noopener">tech rider</a></dd>
         <dt>Based in</dt>
         <dd>Padua, Italy</dd>
       </dl>
@@ -70,15 +72,16 @@ description: "Information, videos and downloadable materials for organisers of c
 <section class="pro-section" id="materiali">
   <div class="container narrow">
     <h2>Materials</h2>
-    <p>Photos, logos and biography for posters, programmes and press releases.</p>
+    <p>Photos, logos and biography for posters, programmes and press releases, plus the tech rider.</p>
     {% include materiali.html %}
     <ul class="press-texts">
       <li><a href="/assets/materiali/antenori-biografia-breve.txt" class="text-link" download>Short biography</a> <span>TXT, Italian and English</span></li>
       <li><a href="/assets/materiali/antenori-biografia-completa.txt" class="text-link" download>Full biography</a> <span>TXT, Italian and English</span></li>
+      <li><a href="/assets/materiali/antenori-tech-rider.pdf" class="text-link" download>Tech rider</a> <span>PDF, amplified concerts</span></li>
     </ul>
     <p class="press-all">
       <a href="/assets/materiali/antenori-materiali.zip" class="btn btn-dark" download>Download all</a>
-      <span>ZIP, 4.0 MB</span>
+      <span>ZIP, 4.3 MB</span>
     </p>
   </div>
 </section>

@@ -42,7 +42,9 @@ description: "Informazioni, video e materiali da scaricare per chi organizza con
         <dt>Discografia</dt>
         <dd>Tales (2022), Tales II (2025)</dd>
         <dt>Spazio scenico</dt>
-        <dd>Circa 8 × 5 m (minimo 6 × 4 m)</dd>
+        <dd>Circa 8 × 5 m (minimo 6 × 4 m) senza amplificazione, 8 × 6 m con amplificazione</dd>
+        <dt>Amplificazione</dt>
+        <dd>Per i concerti all’aperto: 4 microfoni e 2 monitor, come da <a href="/assets/materiali/antenori-scheda-tecnica.pdf" class="text-link" target="_blank" rel="noopener">scheda tecnica</a></dd>
         <dt>Sede</dt>
         <dd>Padova</dd>
       </dl>
@@ -70,15 +72,16 @@ description: "Informazioni, video e materiali da scaricare per chi organizza con
 <section class="pro-section" id="materiali">
   <div class="container narrow">
     <h2>Materiali</h2>
-    <p>Foto, loghi e biografia per locandine, programmi di sala e comunicati.</p>
+    <p>Foto, loghi e biografia per locandine, programmi di sala e comunicati, più la scheda tecnica.</p>
     {% include materiali.html %}
     <ul class="press-texts">
       <li><a href="/assets/materiali/antenori-biografia-breve.txt" class="text-link" download>Biografia breve</a> <span>TXT, italiano e inglese</span></li>
       <li><a href="/assets/materiali/antenori-biografia-completa.txt" class="text-link" download>Biografia completa</a> <span>TXT, italiano e inglese</span></li>
+      <li><a href="/assets/materiali/antenori-scheda-tecnica.pdf" class="text-link" download>Scheda tecnica</a> <span>PDF, concerti amplificati</span></li>
     </ul>
     <p class="press-all">
       <a href="/assets/materiali/antenori-materiali.zip" class="btn btn-dark" download>Scarica tutto</a>
-      <span>ZIP, 4,0 MB</span>
+      <span>ZIP, 4,3 MB</span>
     </p>
   </div>
 </section>
