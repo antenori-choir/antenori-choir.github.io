@@ -248,81 +248,155 @@ p {
   text-underline-offset: 3px;
 }
 
-/* pagina Invitaci */
-.invite-intro {
-  padding-top: 110px;
-  text-align: center;
+/* pagina Per gli organizzatori */
+.pro-intro {
+  padding: 110px 0 24px;
 }
 
-.invite-intro h1 {
+.pro-intro h1 {
   font-size: 56px;
   line-height: 1.1;
 }
 
-.invite-intro p {
-  max-width: 640px;
-  margin: 18px auto 26px;
+.pro-intro p {
+  margin: 14px 0 24px;
   font-size: 19px;
 }
 
-.invite-photo {
-  max-width: 1080px;
-  margin: 0 auto;
-  padding: 0 10px;
+.pro-buttons,
+.press-all {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
 }
 
-.invite-photo img {
-  display: block;
-  width: 100%;
-  height: auto;
-  border-radius: 14px;
-}
-
-.invite-photo figcaption {
-  margin-top: 8px;
-  font-size: 14px;
-  line-height: 1.4;
-  text-align: center;
-  color: #666;
-}
-
-.invite-columns {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 0 50px;
-  padding-top: 20px;
-  padding-bottom: 40px;
-}
-
-.invite-columns h2,
-.invite-videos h2,
-.invite-contact h2 {
-  font-size: 28px;
-}
-
-.invite-videos {
-  padding-top: 30px;
-}
-
-.invite-videos h2,
-.invite-contact .container {
-  text-align: center;
-}
-
-.invite-contact {
-  padding: 30px 0 70px;
+.btn-dark,
+.btn-line {
+  display: inline-block;
+  border-color: #151515;
+  color: #151515;
 }
 
 .btn-dark {
-  display: inline-block;
-  border-color: #151515;
   background: #151515;
   color: #fff;
 }
 
-.invite-mail {
-  margin-bottom: 34px;
-  font-size: 15px;
+.pro-photo {
+  margin-top: 0;
+  margin-bottom: 0;
+}
+
+.pro-photo img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.pro-photo figcaption {
+  margin-top: 8px;
+  font-size: 14px;
+  line-height: 1.4;
+  color: #666;
+}
+
+.pro-section {
+  padding: 40px 0;
+  scroll-margin-top: 30px;
+}
+
+.pro-section h2 {
+  margin-top: 0;
+  font-size: 30px;
+}
+
+.pro-columns {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px 60px;
+}
+
+.pro-facts {
+  margin: 20px 0 0;
+  border-top: 1px solid #151515;
+}
+
+.pro-facts dt {
+  padding-top: 12px;
+  font-size: 13px;
+  color: #666;
+}
+
+.pro-facts dd {
+  margin: 0;
+  padding: 2px 0 12px;
+  border-bottom: 1px solid #ddd;
+  font-size: 16px;
+  line-height: 1.45;
+}
+
+.press-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 28px 24px;
+  margin: 26px 0 30px;
+}
+
+.press-thumb {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  aspect-ratio: 3 / 2;
+  margin-bottom: 10px;
+  overflow: hidden;
+}
+
+.press-thumb img {
+  max-width: 76%;
+  max-height: 66%;
+}
+
+.press-foto {
+  background: #efefef;
+}
+
+.press-foto img {
+  max-width: 100%;
+  max-height: 100%;
+}
+
+.press-chiaro {
+  background: #efefef;
+}
+
+.press-scuro {
+  background: #2b2b2b;
+}
+
+.press-name,
+.press-format {
+  display: block;
+  line-height: 1.4;
+}
+
+.press-name {
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.press-format,
+.press-all span {
+  font-size: 13px;
+  color: #666;
+}
+
+.press-all .text-link {
+  margin-left: 12px;
+}
+
+.pro-contact {
+  padding-bottom: 80px;
 }
 
 /* premi: una riga discreta sotto la presentazione */
@@ -1380,20 +1454,25 @@ p {
 
   /* media */
 
-  .invite-intro {
+  .pro-intro {
     padding-top: 80px;
   }
 
-  .invite-intro h1 {
+  .pro-intro h1 {
     font-size: 36px;
   }
 
-  .invite-intro p {
+  .pro-intro p {
     font-size: 17px;
   }
 
-  .invite-columns {
+  .pro-columns {
     grid-template-columns: 1fr;
+  }
+
+  .press-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 22px 14px;
   }
 
   .video-grid {

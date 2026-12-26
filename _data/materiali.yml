@@ -1,0 +1,46 @@
+# MATERIALI DA SCARICARE (pagina "Per gli organizzatori", in italiano e in inglese)
+# I file stanno in /assets/materiali/. Per sostituirne uno basta caricarne un altro con lo stesso nome
+# e aggiornare "formato". Ricordarsi di rifare anche antenori-materiali.zip.
+# - sfondo: "foto", "chiaro" (loghi neri) oppure "scuro" (logo bianco)
+
+- titolo: Foto del coro
+  titolo_en: Choir photo
+  file: antenori-foto-coro.jpg
+  anteprima: /assets/images/coro-venezia-2026.jpg
+  formato: "JPG, 2139 × 1425 px"
+  sfondo: foto
+
+- titolo: Foto del coro, verticale
+  titolo_en: Choir photo, portrait
+  file: antenori-foto-coro-verticale.jpg
+  anteprima: /assets/images/coro-venezia-2026-verticale.jpg
+  formato: "JPG, 1511 × 1889 px"
+  sfondo: foto
+
+- titolo: Foto di concerto
+  titolo_en: Concert photo
+  file: antenori-foto-concerto.jpg
+  anteprima: /assets/images/concerto-san-gaetano-2026.jpg
+  formato: "JPG, 1432 × 954 px"
+  sfondo: foto
+
+- titolo: Logo nero
+  titolo_en: Black logo
+  file: antenori-logo-nero.png
+  anteprima: /assets/images/logo_nero_orizzontale.png
+  formato: "PNG, 2429 × 612 px"
+  sfondo: chiaro
+
+- titolo: Logo bianco
+  titolo_en: White logo
+  file: antenori-logo-bianco.png
+  anteprima: /assets/images/logo.png
+  formato: "PNG, 2429 × 612 px"
+  sfondo: scuro
+
+- titolo: Logo verticale
+  titolo_en: Stacked logo
+  file: antenori-logo-verticale-nero.png
+  anteprima: /assets/images/logo_nero.png
+  formato: "PNG, 1193 × 939 px"
+  sfondo: chiaro

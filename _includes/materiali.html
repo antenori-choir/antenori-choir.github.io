@@ -1,0 +1,10 @@
+{% assign L = page.lang | default: 'it' %}
+<div class="press-grid">
+  {% for m in site.data.materiali %}
+  <a href="/assets/materiali/{{ m.file }}" class="press-item" download>
+    <span class="press-thumb press-{{ m.sfondo }}"><img src="{{ m.anteprima }}" alt="" loading="lazy"></span>
+    <span class="press-name">{% if L == 'en' %}{{ m.titolo_en }}{% else %}{{ m.titolo }}{% endif %}</span>
+    <span class="press-format">{{ m.formato }}</span>
+  </a>
+  {% endfor %}
+</div>

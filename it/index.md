@@ -97,7 +97,7 @@ description: "Antènori, coro di voci maschili di Padova diretto da Francesco Va
       <a href="mailto:corogliantenori@gmail.com">corogliantenori@gmail.com</a>
     </p>
     <p>
-      Organizzate un concerto o una rassegna? <a href="/it/invitaci/" class="text-link">Invitateci a cantare</a>.
+      Per chi organizza concerti e rassegne: <a href="/it/organizzatori/" class="text-link">informazioni e materiali</a>.
     </p>
   </div>
 </section>
