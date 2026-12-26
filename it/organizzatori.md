@@ -11,7 +11,7 @@ description: "Informazioni e materiali da scaricare per chi organizza concerti, 
     <h1>Per gli organizzatori</h1>
     <p>Informazioni e materiali per concerti, rassegne e festival.</p>
     <div class="pro-buttons">
-      <a href="mailto:corogliantenori@gmail.com?subject=Richiesta%20concerto" class="btn btn-dark">Richiedi informazioni</a>
+      <a href="#contatti" class="btn btn-dark">Richiedi informazioni</a>
       <a href="#materiali" class="btn btn-line">Scarica i materiali</a>
     </div>
   </div>
@@ -71,7 +71,7 @@ description: "Informazioni e materiali da scaricare per chi organizza concerti, 
   </div>
 </section>
 
-<section class="pro-section pro-contact">
+<section class="pro-section pro-contact" id="contatti">
   <div class="container narrow">
     <h2>Contatti</h2>
     <p>Per informazioni e disponibilità:</p>
