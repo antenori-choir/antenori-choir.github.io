@@ -96,6 +96,9 @@ description: "Antènori, a male voice choir from Padua, Italy, conducted by Fran
     <p>
       <a href="mailto:corogliantenori@gmail.com">corogliantenori@gmail.com</a>
     </p>
+    <p>
+      Organising a concert or a festival? <a href="/en/invite-us/" class="text-link">Invite us to sing</a>.
+    </p>
   </div>
 </section>
 
