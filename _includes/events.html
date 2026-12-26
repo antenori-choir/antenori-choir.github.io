@@ -72,11 +72,8 @@
           {% include evento-orari.html %}
           {% capture cal_titolo %}{{ ev_titolo }} ({{ t.calendar_name }}){% endcapture %}
           {% assign cal_note = ev_note | replace: '<br>', ' ' | strip_html %}
-          <details class="event-calendar">
-            <summary>{{ t.add_calendar }}</summary>
-            <a href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text={{ cal_titolo | url_encode }}&amp;dates={{ cal_inizio }}/{{ cal_fine }}&amp;ctz=Europe/Rome&amp;location={{ ev_luogo | url_encode }}&amp;details={{ cal_note | url_encode }}" target="_blank" rel="noopener noreferrer">Google Calendar</a>
-            {% if cal_n <= 6 %}<a href="/calendario/{{ L }}-{{ cal_n }}.ics">{{ t.calendar_other }}</a>{% endif %}
-          </details>
+          {% capture cal_google %}https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text={{ cal_titolo | url_encode }}&amp;dates={{ cal_inizio }}/{{ cal_fine }}&amp;ctz=Europe/Rome&amp;location={{ ev_luogo | url_encode }}&amp;details={{ cal_note | url_encode }}{% endcapture %}
+          <a class="event-calendar" href="{% if cal_n <= 6 %}/calendario/{{ L }}-{{ cal_n }}.ics{% else %}{{ cal_google }}{% endif %}" data-google="{{ cal_google }}">{{ t.add_calendar }}</a>
         </div>
 
       </div>

@@ -31,6 +31,17 @@ const nextConcert = document.querySelector('[data-next-concert]');
 if (nextConcert) nextConcert.hidden = !eventRows.some(row => !row.hidden);
 
 
+// ===== AGGIUNGI AL CALENDARIO =====
+// su Android apre Google Calendar, su tutti gli altri dispositivi il file .ics
+if (/Android|CrOS/i.test(navigator.userAgent)) {
+  document.querySelectorAll('.event-calendar[data-google]').forEach(link => {
+    link.href = link.dataset.google;
+    link.target = '_blank';
+    link.rel = 'noopener noreferrer';
+  });
+}
+
+
 // ===== MENU HAMBURGER =====
 const toggle = document.querySelector('.nav-toggle');
 const menu = document.querySelector('.nav-menu');

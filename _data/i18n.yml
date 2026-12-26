@@ -36,7 +36,6 @@ it:
   cookie_text: 'Usiamo i <a href="PRIVACY_URL">cookie</a> per migliorare questo sito.'
   privacy_url: /it/privacy/
   add_calendar: Aggiungi al calendario
-  calendar_other: Apple, Outlook e altri
   calendar_name: coro Antènori
   cookie_accept: Accetta
   cookie_decline: Rifiuta cookie analytics
@@ -74,7 +73,6 @@ en:
   cookie_text: 'We use <a href="PRIVACY_URL">cookies</a> to improve this site.'
   privacy_url: /en/privacy/
   add_calendar: Add to calendar
-  calendar_other: Apple, Outlook and others
   calendar_name: Antènori choir
   cookie_accept: Accept
   cookie_decline: Decline analytics cookies

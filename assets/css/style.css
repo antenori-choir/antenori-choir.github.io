@@ -664,39 +664,18 @@ p {
 
 /* aggiungi al calendario */
 .event-calendar {
-  margin-top: 12px;
-  font-size: 14px;
-}
-
-.event-calendar summary {
   display: inline-block;
+  margin-top: 12px;
   padding: 7px 14px;
   border: 1px solid #151515;
   border-radius: 999px;
+  font-size: 14px;
   font-weight: 600;
   line-height: 1.2;
-  list-style: none;
-  cursor: pointer;
 }
 
-.event-calendar summary::-webkit-details-marker {
-  display: none;
-}
-
-.event-calendar summary::before {
+.event-calendar::before {
   content: "+ ";
-}
-
-.event-calendar[open] summary {
-  margin-bottom: 4px;
-}
-
-.event-calendar a {
-  display: block;
-  width: fit-content;
-  padding: 8px 0;
-  text-decoration: underline;
-  text-underline-offset: 3px;
 }
 
 /* eventi passati / nessun evento */
