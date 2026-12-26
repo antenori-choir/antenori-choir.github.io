@@ -7,6 +7,8 @@
 # - Gli eventi con data passata NON vengono mostrati automaticamente (non serve cancellarli)
 # - Per la versione inglese del sito si possono aggiungere i campi titolo_en, luogo_en e note_en
 #   (se mancano, il sito inglese usa i testi italiani)
+# - Il pulsante "Aggiungi al calendario" e automatico (primi 6 eventi in programma). Durata: 90 minuti,
+#   per cambiarla aggiungere il campo durata in minuti, ad esempio  durata: 120
 # n.b. il campo immagine prende le immagini precaricate nel sito, sono in totale 7 e seguono il nome in ordine crescente (evento-1.jpg, evento-2.jpg...)
 
 # data: 2026-06-12

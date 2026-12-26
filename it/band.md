@@ -45,7 +45,7 @@ Fiati incandescenti e voci che conquistano, chitarre che mordono e tastiere che 
   <div class="container narrow">
     <div class="video">
       <iframe
-          src="https://www.youtube.com/embed/b33TiiQ4TXg"
+          src="https://www.youtube-nocookie.com/embed/b33TiiQ4TXg"
           style="display:block; width:50%; min-width:320px; aspect-ratio:9/10; margin:0 auto; border:0;"
           title="YouTube Shorts"
           allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"

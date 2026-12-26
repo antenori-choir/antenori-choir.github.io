@@ -414,21 +414,56 @@ p {
   color: #666;
 }
 
-.pro-video iframe {
-  display: block;
-  width: 100%;
-  aspect-ratio: 16 / 9;
-  border: 0;
-}
-
-.pro-section .pro-caption {
-  margin-top: 10px;
-  font-size: 14px;
-  color: #666;
-}
-
 .pro-contact {
   padding-bottom: 80px;
+}
+
+/* privacy */
+.privacy {
+  padding: 110px 0 60px;
+}
+
+.privacy .container {
+  max-width: 760px;
+}
+
+.privacy h1 {
+  font-size: 44px;
+  line-height: 1.1;
+}
+
+.privacy h2 {
+  margin: 36px 0 10px;
+  font-size: 24px;
+}
+
+.privacy ul {
+  margin: 0;
+  padding-left: 20px;
+}
+
+.privacy li {
+  margin-bottom: 12px;
+  font-size: 17px;
+  line-height: 1.6;
+  color: #444;
+}
+
+.privacy button {
+  background: transparent;
+  font-family: inherit;
+  cursor: pointer;
+}
+
+.privacy .privacy-date {
+  margin-top: 36px;
+  font-size: 14px;
+}
+
+.cookie-banner p a {
+  color: #fff;
+  text-decoration: underline;
+  text-underline-offset: 3px;
 }
 
 /* premi: una riga discreta sotto la presentazione */
@@ -627,6 +662,43 @@ p {
   font-size: 14px;
 }
 
+/* aggiungi al calendario */
+.event-calendar {
+  margin-top: 12px;
+  font-size: 14px;
+}
+
+.event-calendar summary {
+  display: inline-block;
+  padding: 7px 14px;
+  border: 1px solid #151515;
+  border-radius: 999px;
+  font-weight: 600;
+  line-height: 1.2;
+  list-style: none;
+  cursor: pointer;
+}
+
+.event-calendar summary::-webkit-details-marker {
+  display: none;
+}
+
+.event-calendar summary::before {
+  content: "+ ";
+}
+
+.event-calendar[open] summary {
+  margin-bottom: 4px;
+}
+
+.event-calendar a {
+  display: block;
+  width: fit-content;
+  padding: 8px 0;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
 /* eventi passati / nessun evento */
 .event-row[hidden],
 .no-events[hidden] {
@@ -710,6 +782,10 @@ p {
 .video-all {
   margin-top: 24px;
   text-align: center;
+}
+
+#audio {
+  scroll-margin-top: 80px;
 }
 
 .audio-block {
@@ -1493,6 +1569,14 @@ p {
 
   .pro-intro {
     padding-top: 80px;
+  }
+
+  .privacy {
+    padding-top: 85px;
+  }
+
+  .privacy h1 {
+    font-size: 34px;
   }
 
   .pro-intro h1 {

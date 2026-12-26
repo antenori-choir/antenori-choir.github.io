@@ -7,7 +7,7 @@
     data-cookie-choice="declined"
     aria-label="{{ t.cookie_decline }}"
   >×</button>
-  <p>{{ t.cookie_text }}</p>
+  {% if page.linktree %}{% assign privacy_url = '/it/privacy/' %}{% else %}{% assign privacy_url = t.privacy_url %}{% endif %}<p>{{ t.cookie_text | replace: 'PRIVACY_URL', privacy_url }}</p>
   <div class="cookie-actions">
     <button type="button" class="cookie-accept" data-cookie-choice="accepted">{{ t.cookie_accept }}</button>
   </div>

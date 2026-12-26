@@ -35,7 +35,7 @@ description: "Antènori, coro di voci maschili di Padova diretto da Francesco Va
       <iframe 
         width="100%" 
         height="350" 
-        src="https://www.youtube.com/embed/Wpz74tFoUWI?rel=0&modestbranding=1"
+        src="https://www.youtube-nocookie.com/embed/Wpz74tFoUWI?rel=0&modestbranding=1"
         title="Coro Antènori"
         frameborder="0" 
         allowfullscreen>

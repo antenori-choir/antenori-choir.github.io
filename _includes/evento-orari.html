@@ -1,0 +1,5 @@
+{%- comment -%} inizio e fine dell'evento per i calendari; la durata in minuti si puo indicare in eventi.yml, altrimenti vale 90 {%- endcomment -%}
+{%- assign cal_testo = evento.data | date: '%Y-%m-%d' | append: ' ' | append: evento.ora -%}
+{%- assign cal_durata = evento.durata | default: 90 | times: 60 -%}
+{%- assign cal_inizio = cal_testo | date: '%Y%m%dT%H%M%S' -%}
+{%- assign cal_fine = cal_testo | date: '%s' | plus: cal_durata | date: '%Y%m%dT%H%M%S' -%}

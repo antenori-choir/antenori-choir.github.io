@@ -3,7 +3,7 @@ layout: default
 title: Per gli organizzatori
 permalink: /it/organizzatori/
 alt_url: /en/organisers/
-description: "Informazioni, video e materiali da scaricare per chi organizza concerti, rassegne e festival con il coro Antènori di Padova."
+description: "Informazioni e materiali da scaricare per chi organizza concerti, rassegne e festival con il coro Antènori di Padova."
 ---
 
 <section class="pro-intro">
@@ -19,8 +19,8 @@ description: "Informazioni, video e materiali da scaricare per chi organizza con
 
 <section>
   <figure class="container narrow pro-photo">
-    <img src="/assets/images/coro-venezia-2026.jpg" width="1600" height="1066" alt="Il coro Antènori sui gradini della chiesa di San Giorgio dei Greci a Venezia">
-    <figcaption>Venezia, chiesa di San Giorgio dei Greci, 20 dicembre 2026</figcaption>
+    <img src="/assets/images/concerto-san-gaetano-2026.jpg" width="1432" height="954" alt="Il coro Antènori in concerto nella chiesa di San Gaetano a Padova">
+    <figcaption>Padova, chiesa di San Gaetano, concerto per il decennale, 12 giugno 2026</figcaption>
   </figure>
 </section>
 
@@ -41,6 +41,8 @@ description: "Informazioni, video e materiali da scaricare per chi organizza con
         <dd>Canto popolare italiano, brani irlandesi, sea shanties, musica rinascimentale e sacra</dd>
         <dt>Discografia</dt>
         <dd>Tales (2022), Tales II (2025)</dd>
+        <dt>Ascolto</dt>
+        <dd><a href="/it/media/#audio" class="text-link">Registrazioni audio</a></dd>
         <dt>Spazio scenico</dt>
         <dd>Circa 8 × 5 m (minimo 6 × 4 m)</dd>
         <dt>Amplificazione</dt>
@@ -49,23 +51,6 @@ description: "Informazioni, video e materiali da scaricare per chi organizza con
         <dd>Padova</dd>
       </dl>
     </div>
-  </div>
-</section>
-
-<section>
-  <figure class="container narrow pro-photo">
-    <img src="/assets/images/concerto-san-gaetano-2026.jpg" width="1432" height="954" alt="Il coro Antènori in concerto nella chiesa di San Gaetano a Padova" loading="lazy">
-    <figcaption>Padova, chiesa di San Gaetano, concerto per il decennale, 12 giugno 2026</figcaption>
-  </figure>
-</section>
-
-<section class="pro-section">
-  <div class="container narrow">
-    <h2>Video</h2>
-    <div class="pro-video">
-      <iframe src="https://www.youtube.com/embed/Wpz74tFoUWI?rel=0" title="Ultimi fior (Giorgio Susana), coro Antènori" loading="lazy" allowfullscreen></iframe>
-    </div>
-    <p class="pro-caption">Ultimi fior (Giorgio Susana) · <a href="https://www.youtube.com/@antenori_ita" class="text-link" target="_blank" rel="noopener noreferrer">Tutti i video su YouTube</a></p>
   </div>
 </section>
 

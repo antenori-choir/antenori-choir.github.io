@@ -80,10 +80,27 @@ if (cookieBanner) {
     cookieBanner.hidden = true;
 
     if (choice === 'accepted') {
+      window[`ga-disable-${analyticsId}`] = false;
       loadGoogleAnalytics();
     }
   });
 }
+
+
+// pagina privacy: cancella la scelta e i cookie di Analytics, poi richiede il consenso
+document.querySelectorAll('[data-cookie-reset]').forEach(button => {
+  button.addEventListener('click', () => {
+    localStorage.removeItem('cookie-consent');
+    window[`ga-disable-${analyticsId}`] = true;
+    const host = location.hostname.replace(/^www\./, '');
+    document.cookie.split(';').map(c => c.split('=')[0].trim()).filter(n => n.startsWith('_ga')).forEach(name => {
+      ['', `; domain=${host}`, `; domain=.${host}`].forEach(domain => {
+        document.cookie = `${name}=; max-age=0; path=/${domain}`;
+      });
+    });
+    if (cookieBanner) cookieBanner.hidden = false;
+  });
+});
 
 
 // ===== SMOOTH SCROLL =====

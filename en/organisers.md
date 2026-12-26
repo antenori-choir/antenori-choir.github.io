@@ -3,7 +3,7 @@ layout: default
 title: For organisers
 permalink: /en/organisers/
 alt_url: /it/organizzatori/
-description: "Information, videos and downloadable materials for organisers of concerts and festivals with Antènori, male voice choir from Padua, Italy."
+description: "Information and downloadable materials for organisers of concerts and festivals with Antènori, male voice choir from Padua, Italy."
 ---
 
 <section class="pro-intro">
@@ -19,8 +19,8 @@ description: "Information, videos and downloadable materials for organisers of c
 
 <section>
   <figure class="container narrow pro-photo">
-    <img src="/assets/images/coro-venezia-2026.jpg" width="1600" height="1066" alt="The Antènori choir on the steps of the church of San Giorgio dei Greci in Venice">
-    <figcaption>Venice, church of San Giorgio dei Greci, 20 December 2026</figcaption>
+    <img src="/assets/images/concerto-san-gaetano-2026.jpg" width="1432" height="954" alt="The Antènori choir in concert in the church of San Gaetano in Padua">
+    <figcaption>Padua, church of San Gaetano, tenth anniversary concert, 12 June 2026</figcaption>
   </figure>
 </section>
 
@@ -41,6 +41,8 @@ description: "Information, videos and downloadable materials for organisers of c
         <dd>Italian folk songs, Irish songs, sea shanties, Renaissance and sacred music</dd>
         <dt>Discography</dt>
         <dd>Tales (2022), Tales II (2025)</dd>
+        <dt>Listen</dt>
+        <dd><a href="/en/media/#audio" class="text-link">Audio recordings</a></dd>
         <dt>Stage space</dt>
         <dd>About 8 × 5 m (minimum 6 × 4 m)</dd>
         <dt>Amplification</dt>
@@ -49,23 +51,6 @@ description: "Information, videos and downloadable materials for organisers of c
         <dd>Padua, Italy</dd>
       </dl>
     </div>
-  </div>
-</section>
-
-<section>
-  <figure class="container narrow pro-photo">
-    <img src="/assets/images/concerto-san-gaetano-2026.jpg" width="1432" height="954" alt="The Antènori choir in concert in the church of San Gaetano in Padua" loading="lazy">
-    <figcaption>Padua, church of San Gaetano, tenth anniversary concert, 12 June 2026</figcaption>
-  </figure>
-</section>
-
-<section class="pro-section">
-  <div class="container narrow">
-    <h2>Video</h2>
-    <div class="pro-video">
-      <iframe src="https://www.youtube.com/embed/Wpz74tFoUWI?rel=0" title="Ultimi fior (Giorgio Susana), Antènori choir" loading="lazy" allowfullscreen></iframe>
-    </div>
-    <p class="pro-caption">Ultimi fior (Giorgio Susana) · <a href="https://www.youtube.com/@antenori_ita" class="text-link" target="_blank" rel="noopener noreferrer">All videos on YouTube</a></p>
   </div>
 </section>
 
