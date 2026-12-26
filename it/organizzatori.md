@@ -58,8 +58,11 @@ description: "Informazioni, video e materiali da scaricare per chi organizza con
 <section class="pro-section">
   <div class="container narrow">
     <h2>Video</h2>
+    <div class="pro-video">
+      <iframe src="https://www.youtube.com/embed/Wpz74tFoUWI?rel=0" title="Ultimi fior (Giorgio Susana), coro Antènori" loading="lazy" allowfullscreen></iframe>
+    </div>
+    <p class="pro-caption">Ultimi fior (Giorgio Susana) · <a href="https://www.youtube.com/@antenori_ita" class="text-link" target="_blank" rel="noopener noreferrer">Tutti i video su YouTube</a></p>
   </div>
-  {% include videos.html %}
 </section>
 
 <section class="pro-section" id="materiali">
@@ -67,10 +70,13 @@ description: "Informazioni, video e materiali da scaricare per chi organizza con
     <h2>Materiali</h2>
     <p>Foto, loghi e biografia per locandine, programmi di sala e comunicati.</p>
     {% include materiali.html %}
+    <ul class="press-texts">
+      <li><a href="/assets/materiali/antenori-biografia-breve.txt" class="text-link" download>Biografia breve</a> <span>TXT, italiano e inglese</span></li>
+      <li><a href="/assets/materiali/antenori-biografia-completa.txt" class="text-link" download>Biografia completa</a> <span>TXT, italiano e inglese</span></li>
+    </ul>
     <p class="press-all">
       <a href="/assets/materiali/antenori-materiali.zip" class="btn btn-dark" download>Scarica tutto</a>
       <span>ZIP, 4,0 MB</span>
-      <a href="/assets/materiali/antenori-biografia.txt" class="text-link" download>Biografia (testo)</a>
     </p>
   </div>
 </section>

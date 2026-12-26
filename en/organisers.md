@@ -58,8 +58,11 @@ description: "Information, videos and downloadable materials for organisers of c
 <section class="pro-section">
   <div class="container narrow">
     <h2>Video</h2>
+    <div class="pro-video">
+      <iframe src="https://www.youtube.com/embed/Wpz74tFoUWI?rel=0" title="Ultimi fior (Giorgio Susana), Antènori choir" loading="lazy" allowfullscreen></iframe>
+    </div>
+    <p class="pro-caption">Ultimi fior (Giorgio Susana) · <a href="https://www.youtube.com/@antenori_ita" class="text-link" target="_blank" rel="noopener noreferrer">All videos on YouTube</a></p>
   </div>
-  {% include videos.html %}
 </section>
 
 <section class="pro-section" id="materiali">
@@ -67,10 +70,13 @@ description: "Information, videos and downloadable materials for organisers of c
     <h2>Materials</h2>
     <p>Photos, logos and biography for posters, programmes and press releases.</p>
     {% include materiali.html %}
+    <ul class="press-texts">
+      <li><a href="/assets/materiali/antenori-biografia-breve.txt" class="text-link" download>Short biography</a> <span>TXT, Italian and English</span></li>
+      <li><a href="/assets/materiali/antenori-biografia-completa.txt" class="text-link" download>Full biography</a> <span>TXT, Italian and English</span></li>
+    </ul>
     <p class="press-all">
       <a href="/assets/materiali/antenori-materiali.zip" class="btn btn-dark" download>Download all</a>
       <span>ZIP, 4.0 MB</span>
-      <a href="/assets/materiali/antenori-biografia.txt" class="text-link" download>Biography (text)</a>
     </p>
   </div>
 </section>

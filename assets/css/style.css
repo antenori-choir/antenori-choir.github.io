@@ -395,8 +395,36 @@ p {
   color: #666;
 }
 
-.press-all .text-link {
-  margin-left: 12px;
+.press-texts {
+  margin: 0 0 30px;
+  padding: 0;
+  list-style: none;
+  border-top: 1px solid #ddd;
+}
+
+.press-texts li {
+  padding: 12px 0;
+  border-bottom: 1px solid #ddd;
+  font-size: 16px;
+}
+
+.press-texts span {
+  margin-left: 10px;
+  font-size: 13px;
+  color: #666;
+}
+
+.pro-video iframe {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border: 0;
+}
+
+.pro-section .pro-caption {
+  margin-top: 10px;
+  font-size: 14px;
+  color: #666;
 }
 
 .pro-contact {
