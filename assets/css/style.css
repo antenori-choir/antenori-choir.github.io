@@ -248,45 +248,11 @@ p {
   text-underline-offset: 3px;
 }
 
-/* premi */
-.awards {
-  margin-top: 60px;
-}
-
-.awards h2 {
-  margin: 0 0 22px;
-  font-size: 20px;
-  line-height: 1.35;
-  text-align: center;
-  text-wrap: balance;
-}
-
-.awards ul {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  margin: 0;
-  padding: 0;
-  list-style: none;
-  border-top: 1px solid #151515;
-  border-bottom: 1px solid #151515;
-}
-
-.awards li {
-  padding: 18px 10px;
+/* premi: una riga discreta sotto la presentazione */
+.awards-line {
+  margin-top: 14px;
   font-size: 15px;
-  line-height: 1.4;
-  text-align: center;
-  color: #444;
-}
-
-.awards li + li {
-  border-left: 1px solid #ddd;
-}
-
-.awards strong {
-  display: block;
-  font-size: 18px;
-  color: #151515;
+  color: #666;
 }
 
 .title-block {
@@ -1339,19 +1305,6 @@ p {
   .video-grid {
     grid-template-columns: 1fr;
     max-width: 420px;
-  }
-
-  .awards ul {
-    grid-template-columns: 1fr;
-  }
-
-  .awards li {
-    padding: 12px 10px;
-  }
-
-  .awards li + li {
-    border-top: 1px solid #ddd;
-    border-left: 0;
   }
 
   /* 10 anni */

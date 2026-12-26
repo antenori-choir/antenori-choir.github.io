@@ -9,14 +9,12 @@ description: "Antènori, coro di voci maschili di Padova diretto da Francesco Va
 
 {% if concerti_in_programma > 0 %}{% include events.html %}{% endif %}
 
-<section class="awards">
+<section class="intro">
   <div class="container narrow">
-    <h2>Tre premi al 12° Festival della Coralità Veneta, 2024</h2>
-    <ul>
-      <li><strong>1° premio</strong> di categoria</li>
-      <li><strong>Premio della Critica</strong> “Carlo Bologna”</li>
-      <li><strong>Migliore</strong> interpretazione</li>
-    </ul>
+    <p>
+      Formazione vocale a voci maschili nata nel 2016 a Padova, il Coro Antènori unisce canto popolare, musica sacra e repertori internazionali. Guidato dal maestro Francesco Valandro, sviluppa un suono contemporaneo radicato nella tradizione. Ha all’attivo concerti anche all’estero e la pubblicazione degli album Tales e Tales II.
+    </p>
+    <p class="awards-line">Nel 2024, al 12° Festival della Coralità Veneta: primo premio di categoria, premio della critica e migliore interpretazione.</p>
   </div>
 </section>
 
@@ -27,14 +25,6 @@ description: "Antènori, coro di voci maschili di Padova diretto da Francesco Va
     </p>
     <p class="quote-author">
       -- Dino Bridda, Commissione Premio della Critica “Carlo Bologna”, 12° Festival della Coralità Veneta
-    </p>
-  </div>
-</section>
-
-<section class="intro">
-  <div class="container narrow">
-    <p>
-      Formazione vocale a voci maschili nata nel 2016 a Padova, il Coro Antènori unisce canto popolare, musica sacra e repertori internazionali. Guidato dal maestro Francesco Valandro, sviluppa un suono contemporaneo radicato nella tradizione. Ha all’attivo concerti anche all’estero e la pubblicazione degli album Tales e Tales II.
     </p>
   </div>
 </section>

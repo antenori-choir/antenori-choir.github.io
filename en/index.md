@@ -9,14 +9,12 @@ description: "Antènori, a male voice choir from Padua, Italy, conducted by Fran
 
 {% if concerti_in_programma > 0 %}{% include events.html %}{% endif %}
 
-<section class="awards">
+<section class="intro">
   <div class="container narrow">
-    <h2>Three awards at the 12th Festival della Coralità Veneta, 2024</h2>
-    <ul>
-      <li><strong>1st prize</strong> in its category</li>
-      <li><strong>Critics' Award</strong> “Carlo Bologna”</li>
-      <li><strong>Best</strong> interpretation</li>
-    </ul>
+    <p>
+      A male-voice vocal ensemble founded in Padua in 2016, Coro Antènori blends folk song, sacred music and international repertoire. Led by maestro Francesco Valandro, it has developed a contemporary sound rooted in tradition. The choir has also performed abroad and has released the albums Tales and Tales II.
+    </p>
+    <p class="awards-line">In 2024, at the 12th Festival della Coralità Veneta: first prize in its category, Critics' Award and best interpretation.</p>
   </div>
 </section>
 
@@ -27,14 +25,6 @@ description: "Antènori, a male voice choir from Padua, Italy, conducted by Fran
     </p>
     <p class="quote-author">
       -- Dino Bridda, Jury of the “Carlo Bologna” Critics' Award, 12th Festival della Coralità Veneta (translated from Italian)
-    </p>
-  </div>
-</section>
-
-<section class="intro">
-  <div class="container narrow">
-    <p>
-      A male-voice vocal ensemble founded in Padua in 2016, Coro Antènori blends folk song, sacred music and international repertoire. Led by maestro Francesco Valandro, it has developed a contemporary sound rooted in tradition. The choir has also performed abroad and has released the albums Tales and Tales II.
     </p>
   </div>
 </section>
