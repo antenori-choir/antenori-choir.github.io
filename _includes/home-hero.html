@@ -14,8 +14,7 @@
     <h1>Antènori</h1>
     <p>{{ t.tagline }}</p>
     <div class="home-hero-buttons">
-      {% if concerti_in_programma > 0 %}<a href="{{ t.home_url }}#{{ t.events_id }}" class="btn btn-main" data-next-concert>{{ t.btn_concert }}</a>{% endif %}
-      <a href="{{ t.media_url }}" class="btn">{{ t.btn_listen }}</a>
+      <a href="{{ t.media_url }}" class="btn btn-main">{{ t.btn_listen }}</a>
     </div>
   </div>
 </section>
