@@ -69,7 +69,7 @@ description: "Informazioni, video e materiali da scaricare per chi organizza con
     {% include materiali.html %}
     <p class="press-all">
       <a href="/assets/materiali/antenori-materiali.zip" class="btn btn-dark" download>Scarica tutto</a>
-      <span>ZIP, 3,1 MB</span>
+      <span>ZIP, 4,0 MB</span>
       <a href="/assets/materiali/antenori-biografia.txt" class="text-link" download>Biografia (testo)</a>
     </p>
   </div>
@@ -78,7 +78,7 @@ description: "Informazioni, video e materiali da scaricare per chi organizza con
 <section class="pro-section pro-contact">
   <div class="container narrow">
     <h2>Contatti</h2>
-    <p>Per disponibilità, programma e condizioni scrivete indicando data, luogo e tipo di evento.</p>
+    <p>Per informazioni e disponibilità:</p>
     <p><a href="mailto:corogliantenori@gmail.com?subject=Richiesta%20concerto" class="text-link">corogliantenori@gmail.com</a></p>
   </div>
 </section>

@@ -69,7 +69,7 @@ description: "Information, videos and downloadable materials for organisers of c
     {% include materiali.html %}
     <p class="press-all">
       <a href="/assets/materiali/antenori-materiali.zip" class="btn btn-dark" download>Download all</a>
-      <span>ZIP, 3.1 MB</span>
+      <span>ZIP, 4.0 MB</span>
       <a href="/assets/materiali/antenori-biografia.txt" class="text-link" download>Biography (text)</a>
     </p>
   </div>
@@ -78,7 +78,7 @@ description: "Information, videos and downloadable materials for organisers of c
 <section class="pro-section pro-contact">
   <div class="container narrow">
     <h2>Contact</h2>
-    <p>For availability, programme and terms, please write to us with the date, venue and type of event.</p>
+    <p>For information and availability:</p>
     <p><a href="mailto:corogliantenori@gmail.com?subject=Concert%20enquiry" class="text-link">corogliantenori@gmail.com</a></p>
   </div>
 </section>

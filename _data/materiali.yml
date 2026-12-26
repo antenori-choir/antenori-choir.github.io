@@ -3,22 +3,29 @@
 # e aggiornare "formato". Ricordarsi di rifare anche antenori-materiali.zip.
 # - sfondo: "foto", "chiaro" (loghi neri) oppure "scuro" (logo bianco)
 
-- titolo: Foto del coro
-  titolo_en: Choir photo
-  file: antenori-foto-coro.jpg
+- titolo: Ritratto del coro
+  titolo_en: Choir portrait
+  file: antenori-foto-ritratto.jpg
+  anteprima: /assets/images/coro-ritratto-anteprima.jpg
+  formato: "JPG, 2511 × 1500 px"
+  sfondo: foto
+
+- titolo: Il coro a Venezia
+  titolo_en: The choir in Venice
+  file: antenori-foto-venezia.jpg
   anteprima: /assets/images/coro-venezia-2026.jpg
   formato: "JPG, 2139 × 1425 px"
   sfondo: foto
 
-- titolo: Foto del coro, verticale
-  titolo_en: Choir photo, portrait
-  file: antenori-foto-coro-verticale.jpg
+- titolo: Venezia, verticale
+  titolo_en: Venice, vertical
+  file: antenori-foto-venezia-verticale.jpg
   anteprima: /assets/images/coro-venezia-2026-verticale.jpg
   formato: "JPG, 1511 × 1889 px"
   sfondo: foto
 
-- titolo: Foto di concerto
-  titolo_en: Concert photo
+- titolo: In concerto
+  titolo_en: In concert
   file: antenori-foto-concerto.jpg
   anteprima: /assets/images/concerto-san-gaetano-2026.jpg
   formato: "JPG, 1432 × 954 px"
