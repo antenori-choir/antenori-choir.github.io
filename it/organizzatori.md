@@ -41,6 +41,8 @@ description: "Informazioni, video e materiali da scaricare per chi organizza con
         <dd>Canto popolare italiano, brani irlandesi, sea shanties, musica rinascimentale e sacra</dd>
         <dt>Discografia</dt>
         <dd>Tales (2022), Tales II (2025)</dd>
+        <dt>Spazio scenico</dt>
+        <dd>Circa 8 × 5 m (minimo 6 × 4 m)</dd>
         <dt>Sede</dt>
         <dd>Padova</dd>
       </dl>

@@ -41,6 +41,8 @@ description: "Information, videos and downloadable materials for organisers of c
         <dd>Italian folk songs, Irish songs, sea shanties, Renaissance and sacred music</dd>
         <dt>Discography</dt>
         <dd>Tales (2022), Tales II (2025)</dd>
+        <dt>Stage space</dt>
+        <dd>About 8 × 5 m (minimum 6 × 4 m)</dd>
         <dt>Based in</dt>
         <dd>Padua, Italy</dd>
       </dl>
