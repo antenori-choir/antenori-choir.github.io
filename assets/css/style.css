@@ -197,29 +197,15 @@ p {
   background: linear-gradient(to top, rgba(0,0,0,0.82), rgba(0,0,0,0.55) 55%, rgba(0,0,0,0));
 }
 
-/* finche il banner dei cookie e aperto, alza il testo per non coprire i pulsanti */
-@media (min-width: 1025px) {
-  body:has(.cookie-banner:not([hidden])) .home-hero-text {
-    padding-bottom: 108px;
-  }
-}
-
 .home-hero-text h1 {
   line-height: 1.05;
   color: #fff;
 }
 
 .home-hero-text p {
-  margin: 6px 0 22px;
+  margin: 6px 0 0;
   font-size: 20px;
   color: #fff;
-}
-
-.home-hero-buttons {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 12px;
 }
 
 .btn {
@@ -500,7 +486,7 @@ p {
   max-width: 750px;
 }
 
-/* in home la citazione sta subito sotto i pulsanti */
+/* in home la citazione sta subito sotto il nome */
 .home-hero + .quote {
   margin-top: 24px;
 }
@@ -1489,7 +1475,7 @@ p {
   }
 
   .home-hero-text p {
-    margin: 4px 0 18px;
+    margin: 4px 0 0;
     font-size: 18px;
     color: #555;
   }

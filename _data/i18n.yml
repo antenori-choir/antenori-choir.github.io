@@ -21,8 +21,6 @@ it:
   description: Coro maschile di Padova
   og_locale: it_IT
   tagline: coro di voci maschili di Padova
-  btn_listen: Ascoltaci
-  media_url: /it/media/
   all_videos: Tutti i video su YouTube
   events_id: prossimi-eventi
   events_title: Prossimi Eventi
@@ -57,8 +55,6 @@ en:
   description: Male voice choir from Padua
   og_locale: en_GB
   tagline: male voice choir from Padua
-  btn_listen: Listen to us
-  media_url: /en/media/
   all_videos: All videos on YouTube
   events_id: upcoming-events
   events_title: Upcoming Events
