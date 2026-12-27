@@ -18,8 +18,6 @@ description: "Antènori, coro di voci maschili di Padova diretto da Francesco Va
   </div>
 </section>
 
-{% if concerti_in_programma > 0 %}{% include events.html %}{% endif %}
-
 <section class="intro">
   <div class="container narrow">
     <p>
@@ -28,6 +26,8 @@ description: "Antènori, coro di voci maschili di Padova diretto da Francesco Va
     <p class="awards-line">Nel 2024, al 12° Festival della Coralità Veneta: primo premio di categoria, premio della critica e migliore interpretazione.</p>
   </div>
 </section>
+
+{% if concerti_in_programma > 0 %}{% include events.html %}{% endif %}
 
 <section class="media">
   <div class="container narrow">

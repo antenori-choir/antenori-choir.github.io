@@ -18,8 +18,6 @@ description: "Antènori, a male voice choir from Padua, Italy, conducted by Fran
   </div>
 </section>
 
-{% if concerti_in_programma > 0 %}{% include events.html %}{% endif %}
-
 <section class="intro">
   <div class="container narrow">
     <p>
@@ -28,6 +26,8 @@ description: "Antènori, a male voice choir from Padua, Italy, conducted by Fran
     <p class="awards-line">In 2024, at the 12th Festival della Coralità Veneta: first prize in its category, Critics' Award and best interpretation.</p>
   </div>
 </section>
+
+{% if concerti_in_programma > 0 %}{% include events.html %}{% endif %}
 
 <section class="media">
   <div class="container narrow">

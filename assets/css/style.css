@@ -459,6 +459,11 @@ p {
   text-underline-offset: 3px;
 }
 
+/* in home il video sta subito sotto gli eventi */
+.eventi + .media {
+  margin-top: 50px;
+}
+
 /* premi: una riga discreta sotto la presentazione */
 .awards-line {
   margin-top: 14px;
