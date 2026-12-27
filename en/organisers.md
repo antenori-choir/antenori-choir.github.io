@@ -1,6 +1,6 @@
 ---
 layout: default
-title: For organisers
+title: Enquiries
 permalink: /en/organisers/
 alt_url: /it/organizzatori/
 description: "Information and downloadable materials for organisers of concerts and festivals with Antènori, male voice choir from Padua, Italy."
@@ -8,7 +8,7 @@ description: "Information and downloadable materials for organisers of concerts 
 
 <section class="pro-intro">
   <div class="container narrow">
-    <h1>For organisers</h1>
+    <h1>Enquiries</h1>
     <p>Information and materials for concerts, series and festivals.</p>
     <div class="pro-buttons">
       <a href="#contact" class="btn btn-dark">Make an enquiry</a>

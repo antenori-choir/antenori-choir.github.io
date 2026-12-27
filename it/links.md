@@ -23,14 +23,6 @@ description: "Watch, listen and find the next concert of Antènori, male voice c
       <img src="/assets/images/logo_nero_orizzontale.png" class="linktree-logo" alt="Antènori">
     </div>
 
-    <div class="linktree-social">
-      {% for item in d.social %}
-      <a href="{{ item.url }}" target="_blank" rel="noopener noreferrer" aria-label="{{ item.label }}" title="{{ item.label }}">
-        <img src="/assets/images/{{ item.icon }}" alt="">
-      </a>
-      {% endfor %}
-    </div>
-
     <div class="linktree-links">
 
       <a href="/it/" class="linktree-item">
@@ -74,6 +66,13 @@ description: "Watch, listen and find the next concert of Antènori, male voice c
           <span class="linktree-release-title">{{ album.title }}</span>
           <span class="linktree-release-sub">{{ album.year }} · Spotify</span>
         </span>
+      </a>
+      {% endfor %}
+
+      {% for item in d.streaming %}
+      <a href="{{ item.url }}" class="linktree-item" target="_blank" rel="noopener noreferrer">
+        <img src="/assets/images/{{ item.icon }}" alt="">
+        <span>{{ item.label }}</span>
       </a>
       {% endfor %}
 

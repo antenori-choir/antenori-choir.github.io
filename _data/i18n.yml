@@ -14,7 +14,7 @@ it:
       url: /it/media/
     - label: EVENTI
       url: /it/#prossimi-eventi
-    - label: ORGANIZZATORI
+    - label: RICHIESTE
       url: /it/organizzatori/
   menu_label: Apri menu
   lang_switch_label: Switch to English
@@ -48,7 +48,7 @@ en:
       url: /en/media/
     - label: EVENTS
       url: /en/#upcoming-events
-    - label: ORGANISERS
+    - label: ENQUIRIES
       url: /en/organisers/
   menu_label: Open menu
   lang_switch_label: Passa all'italiano

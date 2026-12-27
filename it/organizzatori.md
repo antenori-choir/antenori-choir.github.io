@@ -1,6 +1,6 @@
 ---
 layout: default
-title: Per gli organizzatori
+title: Richieste
 permalink: /it/organizzatori/
 alt_url: /en/organisers/
 description: "Informazioni e materiali da scaricare per chi organizza concerti, rassegne e festival con il coro Antènori di Padova."
@@ -8,7 +8,7 @@ description: "Informazioni e materiali da scaricare per chi organizza concerti, 
 
 <section class="pro-intro">
   <div class="container narrow">
-    <h1>Per gli organizzatori</h1>
+    <h1>Richieste</h1>
     <p>Informazioni e materiali per concerti, rassegne e festival.</p>
     <div class="pro-buttons">
       <a href="#contatti" class="btn btn-dark">Richiedi informazioni</a>

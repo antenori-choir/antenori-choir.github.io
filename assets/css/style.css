@@ -241,7 +241,7 @@ p {
   text-underline-offset: 3px;
 }
 
-/* pagina Per gli organizzatori */
+/* pagina Richieste */
 .pro-intro {
   padding: 110px 0 24px;
 }
@@ -1129,30 +1129,6 @@ p {
 }
 
 /* nuova pagina linktree: titoli di sezione, video, dischi */
-/* barra con le icone dei canali */
-.linktree-social {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 12px 14px;
-  margin: 0 0 26px;
-}
-
-.linktree-social a {
-  display: block;
-  line-height: 0;
-  transition: opacity 0.2s ease;
-}
-
-.linktree-social a:hover {
-  opacity: 0.6;
-}
-
-.linktree-social img {
-  width: 28px;
-  height: 28px;
-}
-
 .linktree-section-title {
   margin: 22px 0 -2px;
   font-size: 15px;
