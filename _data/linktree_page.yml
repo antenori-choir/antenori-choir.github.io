@@ -18,6 +18,18 @@ channel_url: https://www.youtube.com/@antenori_ita?sub_confirmation=1
 # PULSANTI DEI SERVIZI. Solo quelli di cui abbiamo un link nostro.
 # Per aggiungerne uno: label, url e icon (file in /assets/images/)
 
+# SEGUICI (YouTube non serve qui: ha gia il pulsante sotto il video)
+follow:
+  - label: Instagram
+    url: https://www.instagram.com/gli_antenori
+    icon: instagram.svg
+  - label: Facebook
+    url: https://www.facebook.com/gliantenori/
+    icon: facebook.svg
+  - label: TikTok
+    url: https://www.tiktok.com/@antenori_coro
+    icon: tiktok.svg
+
 # ASCOLTO
 streaming:
   - label: Spotify
@@ -32,21 +44,6 @@ streaming:
   - label: Tidal
     url: https://tidal.com/artist/34170256
     icon: tidal.svg
-
-# SEGUICI
-follow:
-  - label: Instagram
-    url: https://www.instagram.com/gli_antenori
-    icon: instagram.svg
-  - label: Facebook
-    url: https://www.facebook.com/gliantenori/
-    icon: facebook.svg
-  - label: TikTok
-    url: https://www.tiktok.com/@antenori_coro
-    icon: tiktok.svg
-  - label: YouTube
-    url: https://www.youtube.com/@antenori_ita
-    icon: youtube.svg
 
 # SOSTIENICI E CONTATTI
 involved:

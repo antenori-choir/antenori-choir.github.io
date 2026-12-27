@@ -59,18 +59,18 @@ description: "Watch, listen and find the next concert of Antènori, male voice c
         <span>Subscribe on YouTube</span>
       </a>
 
-      <h2 class="linktree-section-title">Listen</h2>
+      <h2 class="linktree-section-title">Follow</h2>
 
-      {% for item in d.streaming %}
+      {% for item in d.follow %}
       <a href="{{ item.url }}" class="linktree-item" target="_blank" rel="noopener noreferrer">
         <img src="/assets/images/{{ item.icon }}" alt="">
         <span>{{ item.label }}</span>
       </a>
       {% endfor %}
 
-      <h2 class="linktree-section-title">Follow</h2>
+      <h2 class="linktree-section-title">Listen</h2>
 
-      {% for item in d.follow %}
+      {% for item in d.streaming %}
       <a href="{{ item.url }}" class="linktree-item" target="_blank" rel="noopener noreferrer">
         <img src="/assets/images/{{ item.icon }}" alt="">
         <span>{{ item.label }}</span>
