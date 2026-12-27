@@ -2,7 +2,8 @@
 # Per cambiare un video, un disco o un pulsante basta modificare qui sotto.
 # Il pulsante "Next concert" invece è automatico: legge il primo evento in programma da eventi.yml.
 
-# VIDEO (compaiono anche nella pagina Media, in italiano e in inglese)
+# VIDEO (compaiono tutti nella pagina Media, in italiano e in inglese;
+# nella pagina links solo quelli con  links: true)
 # - id: la parte finale dell'indirizzo YouTube (youtube.com/watch?v=QUESTA_PARTE)
 # - title: il titolo da mostrare sotto la miniatura (se vuoto non compare)
 videos:
@@ -10,16 +11,14 @@ videos:
     title: "The Seed (Aurora) · arr. F. Valandro"
   - id: Wpz74tFoUWI
     title: "Ultimi fior (Giorgio Susana)"
+    links: true
 
 channel_url: https://www.youtube.com/@antenori_ita?sub_confirmation=1
-
-# DISCHI: non servono qui, la sezione Listen legge tutti gli album da albums.yml
-# (dal più recente al meno recente), quindi basta aggiungere l'album là.
 
 # PULSANTI DEI SERVIZI. Solo quelli di cui abbiamo un link nostro.
 # Per aggiungerne uno: label, url e icon (file in /assets/images/)
 
-# ASCOLTO (sotto i dischi)
+# ASCOLTO
 streaming:
   - label: Spotify
     url: https://open.spotify.com/artist/2gCHa0jcrMyr2EAPoE8W5P

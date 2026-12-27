@@ -32,6 +32,7 @@ description: "Watch, listen and find the next concert of Antènori, male voice c
 
       {% if prossimo %}
       <a href="/it/#prossimi-eventi" class="linktree-item linktree-item-featured">
+        <img src="/assets/images/calendario.svg" alt="">
         <span class="linktree-item-text">
           <span class="linktree-item-label">Next concert</span>
           <span class="linktree-item-sub">{{ prossimo.titolo_en | default: prossimo.titolo }}<br>{{ prossimo.data | date: "%-d %B %Y" }}</span>
@@ -42,6 +43,7 @@ description: "Watch, listen and find the next concert of Antènori, male voice c
       <h2 class="linktree-section-title">Watch</h2>
 
       {% for video in d.videos %}
+      {% if video.links %}
       <a href="https://www.youtube.com/watch?v={{ video.id }}" class="linktree-video" target="_blank" rel="noopener noreferrer">
         <span class="linktree-video-thumb">
           <img src="https://i.ytimg.com/vi/{{ video.id }}/hqdefault.jpg" alt="" loading="lazy">
@@ -49,6 +51,7 @@ description: "Watch, listen and find the next concert of Antènori, male voice c
         </span>
         {% if video.title != blank %}<span class="linktree-video-title">{{ video.title }}</span>{% endif %}
       </a>
+      {% endif %}
       {% endfor %}
 
       <a href="{{ d.channel_url }}" class="linktree-item" target="_blank" rel="noopener noreferrer">
@@ -57,17 +60,6 @@ description: "Watch, listen and find the next concert of Antènori, male voice c
       </a>
 
       <h2 class="linktree-section-title">Listen</h2>
-
-      {% assign album_ordinati = site.data.albums | sort: 'year' | reverse %}
-      {% for album in album_ordinati %}
-      <a href="{{ album.link }}" class="linktree-release" target="_blank" rel="noopener noreferrer">
-        <img src="{{ album.image }}" alt="" loading="lazy">
-        <span class="linktree-release-text">
-          <span class="linktree-release-title">{{ album.title }}</span>
-          <span class="linktree-release-sub">{{ album.year }} · Spotify</span>
-        </span>
-      </a>
-      {% endfor %}
 
       {% for item in d.streaming %}
       <a href="{{ item.url }}" class="linktree-item" target="_blank" rel="noopener noreferrer">
